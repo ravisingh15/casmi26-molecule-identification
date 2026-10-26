@@ -1,11 +1,13 @@
 """best_pool_fz of the PubChem gate for the NP panel, with and without the truth in the pool (v3 A+B logits).
 usage: python np_poolfz.py <v3_code> <v3_models> <pool_dir> <train.parquet> <out.parquet> <probe_dir>"""
 import os, sys, glob
+from pathlib import Path
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 V3CODE, V3MOD, POOL, TRAIN, OUT, PROBE = sys.argv[1:7]
 sys.path.insert(0, V3CODE); sys.path.insert(0, PROBE)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 import torch
-import probe_core2 as pc
+from casmi26 import probe_core2 as pc
 from casmi import fpnet, chem
 ts = pd.read_parquet(os.path.join(POOL, 'train_structs.parquet'))
 np_keys = sorted(set(ts.loc[(ts.libmask.astype('int64') & (1 << 9)) != 0, 'key']))

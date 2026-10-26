@@ -1,0 +1,227 @@
+{
+  "scanned_files": 86,
+  "duplicate_groups": [
+    {
+      "sha256": "688d9630b4871ce589030b44c02a96e1f5863240f6703ec67e120cc2a848d8ee",
+      "size": 4420769619,
+      "wasted_bytes": 22103848095,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/inputs/no_reference/train.parquet",
+        "audits/2026-10-21-v480-validation/matrix/inputs/removed_from_both_databases/train.parquet",
+        "experiments/matched_validation_preflight/inputs/no_reference/train.parquet",
+        "experiments/matched_validation_preflight/inputs/removed_from_both_databases/train.parquet",
+        "archive/kaggle_runs/kaggle_matched_validation_v484/download/matrix/inputs/no_reference/train.parquet",
+        "archive/kaggle_runs/kaggle_matched_validation_v484/download/matrix/inputs/removed_from_both_databases/train.parquet"
+      ]
+    },
+    {
+      "sha256": "8e4f1df9328d337908b7c547d562bea84899776b0830b2b816153af3a1dde2f6",
+      "size": 4437109976,
+      "wasted_bytes": 8874219952,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/inputs/reference_visible/train.parquet",
+        "experiments/matched_validation_preflight/inputs/reference_visible/train.parquet",
+        "archive/kaggle_runs/kaggle_matched_validation_v484/download/matrix/inputs/reference_visible/train.parquet"
+      ]
+    },
+    {
+      "sha256": "5cb114efde28e0f5051b6dadce7ef1ab7d42f2410c533dafa03af752745d884a",
+      "size": 533129912,
+      "wasted_bytes": 2132519648,
+      "paths": [
+        "audits/2026-10-26-v45-smoke/external_reference_8c243w50/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v23_fivefold_frontier/output/external_reference_tuw7j9c4/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/external_reference_z89_umqc/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v28_dual_polarity_mist/output/external_reference_wkjxwiu1/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v32_clean_mist/output/external_reference_t6ywi0n0/spec_mz.npy"
+      ]
+    },
+    {
+      "sha256": "dc7c781c6a0411584bc273bad7c8a860cbc3f362f776b504049b329e22a11218",
+      "size": 533129912,
+      "wasted_bytes": 2132519648,
+      "paths": [
+        "audits/2026-10-26-v45-smoke/external_reference_8c243w50/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v23_fivefold_frontier/output/external_reference_tuw7j9c4/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/external_reference_z89_umqc/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v28_dual_polarity_mist/output/external_reference_wkjxwiu1/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v32_clean_mist/output/external_reference_t6ywi0n0/spec_it.npy"
+      ]
+    },
+    {
+      "sha256": "482332fec3fabcc46e06ce1b23d79e633af7009b8190a3dcd0a675121b42342b",
+      "size": 532912560,
+      "wasted_bytes": 2131650240,
+      "paths": [
+        "archive/runtime/work/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_apex_v900/output/work/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v22_n1_challenger/output/work/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/work/spec_mz.npy",
+        "archive/kaggle_runs/kaggle_submission_v481_npprior/output/work/spec_mz.npy"
+      ]
+    },
+    {
+      "sha256": "9e127f00eb9d4217403991304e69166adc9a36a5e624ce7fd1ddbf6b1417cc23",
+      "size": 532912560,
+      "wasted_bytes": 2131650240,
+      "paths": [
+        "archive/runtime/work/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_apex_v900/output/work/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v22_n1_challenger/output/work/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/work/spec_it.npy",
+        "archive/kaggle_runs/kaggle_submission_v481_npprior/output/work/spec_it.npy"
+      ]
+    },
+    {
+      "sha256": "3b8ced749b597a138d185d69ab717f7c783b1999944206095a0ca8b4bad1afd3",
+      "size": 749326464,
+      "wasted_bytes": 1498652928,
+      "paths": [
+        "experiments/dreams_v1/structure_embeddings.npy",
+        "experiments/dreams_v2/structure_embeddings.npy",
+        "experiments/dreams_v3/structure_embeddings.npy"
+      ]
+    },
+    {
+      "sha256": "8527d1c0828d7067845199e64f1d5b0bab51b866e151c05b0b1a53207a4bcbba",
+      "size": 531008440,
+      "wasted_bytes": 531008440,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/no_reference/work/spec_mz.npy",
+        "audits/2026-10-21-v480-validation/matrix/removed_from_both_databases/work/spec_mz.npy"
+      ]
+    },
+    {
+      "sha256": "a26d2f2d33daf750b75fec51e6b687d61b56a1f3d4d4340e58838682ec360c1d",
+      "size": 531008440,
+      "wasted_bytes": 531008440,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/no_reference/work/spec_it.npy",
+        "audits/2026-10-21-v480-validation/matrix/removed_from_both_databases/work/spec_it.npy"
+      ]
+    },
+    {
+      "sha256": "38d50fa8fdf9a3db9861eee2ee04dd59d2b20ac51e11ba7be0642386228f44b7",
+      "size": 181939584,
+      "wasted_bytes": 363879168,
+      "paths": [
+        "experiments/dreams_v1/pool_morgan2048.npy",
+        "experiments/dreams_v2/pool_morgan2048.npy",
+        "experiments/dreams_v3/pool_morgan2048.npy"
+      ]
+    },
+    {
+      "sha256": "c02b14e5b793c6ffc65913d9e00c49982ab58a5d58d04daade154767ae5815d1",
+      "size": 59146715,
+      "wasted_bytes": 236586860,
+      "paths": [
+        "audits/2026-10-26-v45-smoke/external_reference_8c243w50/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v23_fivefold_frontier/output/external_reference_tuw7j9c4/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/external_reference_z89_umqc/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v28_dual_polarity_mist/output/external_reference_wkjxwiu1/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v32_clean_mist/output/external_reference_t6ywi0n0/spec_meta.parquet"
+      ]
+    },
+    {
+      "sha256": "3fc16e1bcf6d7b77224aec6a797e3d075334ae640437bde2aeaf6fcf74923ce2",
+      "size": 163737728,
+      "wasted_bytes": 163737728,
+      "paths": [
+        "experiments/local_retrieval_loss_convergence_v1/fit_x.npy",
+        "experiments/local_retrieval_loss_v1/fit_x.npy"
+      ]
+    },
+    {
+      "sha256": "2c1046da0b9dd0adc77c664afc86b6d46566486f899d621013c7b18299def0e4",
+      "size": 54036259,
+      "wasted_bytes": 162108777,
+      "paths": [
+        "archive/kaggle_runs/kaggle_submission_apex_v900/output/work/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v22_n1_challenger/output/work/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/work/spec_meta.parquet",
+        "archive/kaggle_runs/kaggle_submission_v481_npprior/output/work/spec_meta.parquet"
+      ]
+    },
+    {
+      "sha256": "9d4f7e94a942cb017726e3c23b2ecca60445186fd8344e2a124fba112408360b",
+      "size": 20323008,
+      "wasted_bytes": 81292032,
+      "paths": [
+        "audits/2026-10-26-v45-smoke/external_reference_8c243w50/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v23_fivefold_frontier/output/external_reference_tuw7j9c4/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/external_reference_z89_umqc/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v28_dual_polarity_mist/output/external_reference_wkjxwiu1/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v32_clean_mist/output/external_reference_t6ywi0n0/spec_off.npy"
+      ]
+    },
+    {
+      "sha256": "af2be108a532a278ec4563c023808b7fa19e40fdf4ea7dc888e980bb6f618e6c",
+      "size": 20317000,
+      "wasted_bytes": 81268000,
+      "paths": [
+        "archive/runtime/work/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_apex_v900/output/work/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v22_n1_challenger/output/work/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v27_sovereign_mist_frontier/output/work/spec_off.npy",
+        "archive/kaggle_runs/kaggle_submission_v481_npprior/output/work/spec_off.npy"
+      ]
+    },
+    {
+      "sha256": "d039736f20849f445e9a24c6a92cda9fab7b5a35ca73885c2c1dbecdf87a45eb",
+      "size": 53932263,
+      "wasted_bytes": 53932263,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/no_reference/work/spec_meta.parquet",
+        "audits/2026-10-21-v480-validation/matrix/removed_from_both_databases/work/spec_meta.parquet"
+      ]
+    },
+    {
+      "sha256": "27ac11d4f14f3fbdc10c8c7c6cb65c5b28c3d7d5087fba75a85a1d0f54bd4b70",
+      "size": 17133794,
+      "wasted_bytes": 34267588,
+      "paths": [
+        "experiments/dreams_v1/structure_embeddings_meta.parquet",
+        "experiments/dreams_v2/structure_embeddings_meta.parquet",
+        "experiments/dreams_v3/structure_embeddings_meta.parquet"
+      ]
+    },
+    {
+      "sha256": "7c16c4968a15956e94eba58e3ff94d4a6c2f6899b10a2f2824047601a46bd6c8",
+      "size": 23795229,
+      "wasted_bytes": 23795229,
+      "paths": [
+        "benchmarks/structures.parquet",
+        "benchmarks/casmi26-identity-disjoint-validation-folds/structures.parquet"
+      ]
+    },
+    {
+      "sha256": "68446abc365cd0a175c8fcf8081828989e92a65d3493312848792d3465d91403",
+      "size": 23678772,
+      "wasted_bytes": 23678772,
+      "paths": [
+        "benchmarks/spectra_folds.parquet",
+        "benchmarks/casmi26-identity-disjoint-validation-folds/spectra_folds.parquet"
+      ]
+    },
+    {
+      "sha256": "bc0c78d423b34d3027b2b3e8d64fcf83989d87107b0ddf2d7feacb0252b4618a",
+      "size": 20254720,
+      "wasted_bytes": 20254720,
+      "paths": [
+        "audits/2026-10-21-v480-validation/matrix/no_reference/work/spec_off.npy",
+        "audits/2026-10-21-v480-validation/matrix/removed_from_both_databases/work/spec_off.npy"
+      ]
+    },
+    {
+      "sha256": "298107b6a94be272ca7f6bbd882427dca10519dca86e85f11ed898f65b8ac3c9",
+      "size": 10240128,
+      "wasted_bytes": 10240128,
+      "paths": [
+        "experiments/local_retrieval_loss_convergence_v1/audit_x.npy",
+        "experiments/local_retrieval_loss_v1/audit_x.npy"
+      ]
+    }
+  ],
+  "reclaimable_bytes": 43322118896,
+  "applied": true
+}

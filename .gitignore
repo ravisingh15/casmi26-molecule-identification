@@ -43,7 +43,6 @@ data/derived/
 
 # Large runtime / third-party assets
 external/
-experiments/
 audits/
 kaggle_*/
 kaggle_generative_assets/
@@ -53,11 +52,36 @@ work/
 test_out/
 test_v850_output/
 
-# Archived runs and research output
-archive/
+# Experiments keep code and small summaries; data/model files are ignored above.
+experiments/*
+!experiments/README.md
+!experiments/clean/
+!experiments/clean/**
 
-# Generated artifacts (submissions, baselines, reports)
-artifacts/
+# Archived runs are kept on disk but out of git.
+archive/*
+!archive/README.md
+
+# Generated artifacts. Frozen baselines and reports are small and tracked.
+artifacts/*
+!artifacts/baselines/
+!artifacts/baselines/**
+!artifacts/reports/
+!artifacts/reports/**
+!artifacts/submissions/
+
+# Keep caches and large binaries out even inside tracked experiment folders
+experiments/clean/**/__pycache__/
+experiments/clean/**/*.py[cod]
+experiments/clean/**/*.pt
+experiments/clean/**/*.pth
+experiments/clean/**/*.ckpt
+experiments/clean/**/*.safetensors
+experiments/clean/**/*.parquet
+experiments/clean/**/*.npy
+experiments/clean/**/*.npz
+experiments/clean/**/*.pkl
+experiments/clean/**/*.h5
 
 # Local secrets
 .env

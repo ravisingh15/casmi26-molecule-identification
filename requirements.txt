@@ -1,0 +1,14 @@
+# Local analysis, notebook builders and tests.
+# Kaggle kernels install their own dependencies from the competition image.
+numpy>=1.26
+pandas>=2.0
+pyarrow>=14
+scikit-learn>=1.3
+torch>=2.0
+rdkit>=2023.9
+threadpoolctl>=3.1
+numba>=0.58
+
+# Tooling
+kaggle>=1.6,<3
+pytest>=7.4

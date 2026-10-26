@@ -7,12 +7,14 @@ and scorer keys for the rows that can matter. Variants are then replayed offline
 usage: python np_tables.py <v3_code> <v3_models> <pool_dir> <tier_dir> <annot_dir> <train.parquet> <out_dir> <workers> <probe_dir>
 """
 import json, os, sys, time
+from pathlib import Path
 import numpy as np
 import pandas as pd
 
 V3CODE, V3MOD, POOL, TIER, ANN, TRAIN, OUT, NW, PROBE = sys.argv[1:10]
 NW = int(NW)
 sys.path.insert(0, V3CODE); sys.path.insert(0, PROBE)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 PPM = 10.0
 _W = {}
 
@@ -84,7 +86,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     import torch, glob
     import pyarrow.parquet as pq
-    import probe_core2 as pc
+    from casmi26 import probe_core2 as pc
     from casmi import fpnet, chem
     ts = pd.read_parquet(os.path.join(POOL, 'train_structs.parquet'))
     np_rows = (ts.libmask.astype('int64') & (1 << 9)) != 0

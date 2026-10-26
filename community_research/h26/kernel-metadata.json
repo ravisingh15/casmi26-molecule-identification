@@ -1,0 +1,23 @@
+{
+  "id": "dmitriyab/casmi26-h26-modified-cosine",
+  "id_no": 139505545,
+  "title": "CASMI26 H26 modified-cosine",
+  "code_file": "casmi26-h26-modified-cosine.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "dmitriyab/casmi26-h26-analogs"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:81b1e7c4b4f0f2a7e0a33943c95754b1b7af6b30d65221633a284b6b601cd84a",
+  "machine_shape": "None"
+}

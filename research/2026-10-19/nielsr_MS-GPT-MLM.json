@@ -1,0 +1,69 @@
+{
+  "_id": "6a6b32fec4649352251beea2",
+  "id": "nielsr/MS-GPT-MLM",
+  "private": false,
+  "tags": [
+    "chemistry",
+    "mass-spectrometry",
+    "molecule-generation",
+    "conditional-language-model",
+    "ms-gpt",
+    "arxiv:2607.23607",
+    "base_model:nielsr/MS-GPT-SAFE-GPT-Base",
+    "base_model:finetune:nielsr/MS-GPT-SAFE-GPT-Base",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "nielsr/MS-GPT-MLM",
+  "author": "nielsr",
+  "sha": "a139951c6cd2b6f31be9a53623a869610ee1d7ec",
+  "lastModified": "2026-07-30T12:37:41.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "tags": [
+      "chemistry",
+      "mass-spectrometry",
+      "molecule-generation",
+      "conditional-language-model",
+      "ms-gpt",
+      "arxiv:2607.23607"
+    ],
+    "base_model": "nielsr/MS-GPT-SAFE-GPT-Base"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "67cd06878e5820d54ca3955784bb891f526f2e28",
+      "size": 1406
+    },
+    {
+      "rfilename": "mlm_pretraining.yaml",
+      "blobId": "d82b4ae6fd1d95675e2ac17cff4fb0f0e8f61439",
+      "size": 600
+    },
+    {
+      "rfilename": "ms_gpt_mlm.pt",
+      "blobId": "353cf8e4f31abc57ac1739febc982bd223acba91",
+      "size": 600506954,
+      "lfs": {
+        "sha256": "e6ac34e9b1767b130ae4d51e39c0fc8921c3ca458d3b69d514ba636ee7883e55",
+        "size": 600506954,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-07-30T11:18:22.000Z",
+  "usedStorage": 600506954
+}

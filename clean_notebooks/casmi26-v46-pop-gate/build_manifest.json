@@ -1,0 +1,26 @@
+{
+  "source_notebook": "clean_notebooks/casmi26-v41-neural025-reproduction/casmi26-v41-neural025-reproduction.ipynb",
+  "source_notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "frozen_source_sha256_before": "aa1a43cd050f5428cad36a82143555422bd897d1ae48ebfc733f90ce67b88743",
+  "frozen_source_sha256_after": "43f6a7395969af786fea23332bad78e433bfaa35a47a4f979b9e0cdb881faea5",
+  "changes": [
+    "frozen cell 43: slots = AGGRESSIVE if rel > 600 or top_pop >= 5 else GENTLE",
+    "frozen cell 30: IS_RERUN forced True for a full visible 400-molecule run",
+    "frozen cell 59: merge_audit.csv instrumentation (no behavior change)",
+    "wrapper cell 4: re-encoded FROZEN_B64 and updated FROZEN_SHA256"
+  ],
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "experiment": "popularity-gated aggressive PubChem slots vs v41 margin gate",
+  "control": "v41 public LB 0.466",
+  "panel_replay": {
+    "pubchem_only": 0.0397,
+    "removed_from_both_databases": -0.0008,
+    "reference_in_other_libraries": -0.0009,
+    "structure_in_pool_no_reference": 0.0
+  },
+  "notebook_sha256": "7846ba7a622d5eb25df02b7be9551357d850eb8f5ea695d2ddbb6b4ef6e53042",
+  "kernel": "ravisinghiitbhu/casmi26-v46-pop-gate",
+  "competition_submission": false,
+  "measured_public_score": null
+}

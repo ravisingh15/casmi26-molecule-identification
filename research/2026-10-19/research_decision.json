@@ -1,0 +1,238 @@
+{
+  "at": "2026-10-19T12:13:29.053770+00:00",
+  "objective": "Improve hidden-test MRR@25 with independently measured structure recovery and matched full-pipeline ranking",
+  "leaderboard": {
+    "best_verified_ours": 0.448,
+    "rejected_fusion": 0.392,
+    "leader_live_20261019": 0.495
+  },
+  "research_findings": [
+    {
+      "method": "MS-GPT posterior query bands",
+      "source": "https://github.com/VIKI623/MS-GPT",
+      "paper": "https://arxiv.org/abs/2607.23607",
+      "fact": "Published generator assumes a known formula and MIST-derived 4096-bit posterior; its base and adapter checkpoints are publicly released.",
+      "our_hypothesis": "Use inferred formula hypotheses and a scaffold-disjoint DreaMS head; sample several posterior thresholds and rank frequency plus spectrum compatibility.",
+      "state": "Implemented; local pilot complete, Kaggle batch launch resource-blocked"
+    },
+    {
+      "method": "Posterior-aligned adaptation",
+      "source": "https://github.com/VIKI623/MS-GPT/blob/main/src/ms_gpt/models/posterior_aligned_adapter.py",
+      "fact": "Authors adapt only query-reading pathways and preserve the chemistry backbone.",
+      "our_hypothesis": "Train a DreaMS-domain adapter rather than reusing an adapter fitted to a different MIST posterior distribution.",
+      "state": "Matched 64-query base/adapter generator ablation complete: both recovered zero identities. No downstream gain established."
+    },
+    {
+      "method": "FRIGID iterative diffusion",
+      "source": "https://github.com/coleygroup/FRIGID",
+      "paper": "https://arxiv.org/abs/2604.16648",
+      "fact": "Formula- and fingerprint-conditioned diffusion with forward-fragmentation refinement. Published benchmark uses known formulas.",
+      "state": "Official 2.8GB archive downloaded and MD5 verified; no FRIGID generation or scoring launched.",
+      "license_note": "Archive metadata declares CC BY-NC 4.0. Code license must not be substituted for weight terms."
+    },
+    {
+      "method": "MS2Forge",
+      "source": "https://github.com/huaqiyao/MS2forge",
+      "fact": "Bayesian-flow molecular generation with spectrum compatibility and fragment-based reranking; separate checkpoint/cache dependencies.",
+      "state": "Reviewed; deferred to avoid simultaneous unvalidated integrations"
+    },
+    {
+      "method": "Instrument-matched validation",
+      "source": "https://github.com/shiferaxa/casmi26/blob/main/docs/plan.md",
+      "fact": "Another participant reports gains in an isolated fingerprint channel reversing after full pipeline integration; this is their experiment, not ours.",
+      "our_decision": "Version-2 reference condition recovered; insertion policies show no gains there. Version 3 resumes no-reference and database-absent conditions with supported-coverage audit."
+    }
+  ],
+  "implemented_artifacts": {
+    "head": "experiments/diffusion_head_v1/complete.json",
+    "head_split": "experiments/diffusion_head_v1/manifest.json",
+    "formula_inputs": "experiments/diffusion_formula_v1/input_manifest.json",
+    "frozen_generator_payload": "experiments/generative_v1/payload_manifest.json",
+    "local_base_pilot": "experiments/generative_pilot/evaluation.json",
+    "oracle_runtime_control": "experiments/generative_runtime_control/outputs/candidates.json",
+    "adapter": "experiments/posterior_alignment_v1/",
+    "gpu_launcher": "experiments/generative_launch/state.json",
+    "fresh_ablation": "experiments/fresh_generation_ablation_v1/state.json",
+    "matched_baseline_build": "kaggle_matched_validation/build_manifest.json",
+    "matched_baseline_run": "experiments/matched_validation_watch/state.json",
+    "formula_replay": "experiments/formula_ranking_v1/manifest.json"
+  },
+  "measured": {
+    "formula_top3": {
+      "fresh": {
+        "hits": 61,
+        "n": 64
+      },
+      "np": {
+        "hits": 233,
+        "n": 250
+      }
+    },
+    "base_generation_pilot": {
+      "fresh_recovered": 0,
+      "n": 4,
+      "samples_per_formula_per_policy": 16,
+      "policies": [
+        "point",
+        "band"
+      ]
+    },
+    "known_caffeine_oracle_runtime_check": {
+      "correct": 32,
+      "samples": 32,
+      "benchmark_evidence": false
+    },
+    "posterior_alignment_teacher_forced": {
+      "complete": true,
+      "steps": 100,
+      "base_validation_ce": 1.6912525966763496,
+      "best_validation_ce": 1.0688718259334564,
+      "caution": "Teacher-forced CE improvement is not molecule recovery or leaderboard evidence",
+      "competition_submission": false
+    },
+    "aligned_generation_fresh64": {
+      "n": 64,
+      "recovered": 0,
+      "hit25": 0,
+      "source": "experiments/fresh_generation_ablation_v1/aligned/evaluation.json",
+      "competition_submission": false
+    },
+    "base_generation_fresh64": {
+      "n": 64,
+      "recovered": 0,
+      "hit25": 0,
+      "source": "experiments/fresh_generation_ablation_v1/base/evaluation.json",
+      "competition_submission": false
+    },
+    "formula_inference": {
+      "results": {
+        "np": {
+          "n": 250,
+          "with_predictions": 250,
+          "true_formula_in_top1": 200,
+          "true_formula_in_top3": 210,
+          "true_formula_in_top5": 213,
+          "true_formula_in_top10": 213
+        },
+        "fresh": {
+          "n": 64,
+          "with_predictions": 64,
+          "true_formula_in_top1": 54,
+          "true_formula_in_top3": 60,
+          "true_formula_in_top5": 62,
+          "true_formula_in_top10": 64
+        }
+      },
+      "source": "msbuddy 0.3.12, inferred from MS/MS and measured precursors only",
+      "no_truth_formula_conditioning": true,
+      "upstream_model_exposure": "unaudited",
+      "competition_submission": false
+    },
+    "matched_reference_partial": {
+      "queries": 64,
+      "tail5_wins": 0,
+      "tail5_losses": 0,
+      "interleave5_wins": 0,
+      "interleave5_losses": 4,
+      "full_matrix_complete": false,
+      "source": "experiments/matched_validation_recovered/reference_visible/tail_research/pairs.csv"
+    },
+    "formula_reference_partial": {
+      "condition": "reference_visible",
+      "condition_complete": true,
+      "full_matrix_complete": false,
+      "results": {
+        "fresh": {
+          "formula_adduct_agreement": {
+            "n": 32,
+            "control_mrr25": 0.6729600694444444,
+            "treatment_mrr25": 0.6729600694444444,
+            "delta": 3.469446951953614e-18,
+            "wins": 0,
+            "losses": 0
+          },
+          "formula_top3": {
+            "n": 32,
+            "control_mrr25": 0.6729600694444444,
+            "treatment_mrr25": 0.6684391996891996,
+            "delta": -0.0045208697552447516,
+            "wins": 1,
+            "losses": 1
+          }
+        },
+        "np": {
+          "formula_adduct_agreement": {
+            "n": 32,
+            "control_mrr25": 0.9072916666666666,
+            "treatment_mrr25": 0.9072916666666666,
+            "delta": 8.673617379884035e-19,
+            "wins": 0,
+            "losses": 0
+          },
+          "formula_top3": {
+            "n": 32,
+            "control_mrr25": 0.9072916666666666,
+            "treatment_mrr25": 0.9072916666666666,
+            "delta": 8.673617379884035e-19,
+            "wins": 0,
+            "losses": 0
+          }
+        }
+      },
+      "limitation": "Only the completed reference condition. Frozen formula policies introduce no candidates and retain the same first three positions. Other conditions are pending; these are not leaderboard scores.",
+      "competition_submission": false
+    },
+    "safety_v2": {
+      "state": "COMPLETE",
+      "verified": true,
+      "kernel": "ravisinghiitbhu/casmi26-novelty-promotion-safety",
+      "version": 2,
+      "cases": 1000,
+      "method": "guarded_tail5_both",
+      "absent_proxy_control": 0.3660380952380953,
+      "absent_proxy_treatment": 0.3736909429700734,
+      "delta": 0.007652847731978166,
+      "wins": 41,
+      "losses": 0,
+      "paired_ci95": [
+        0.005598716356107661,
+        0.009848305571240355
+      ],
+      "qualification": {
+        "guarded_promote_both_margin": {
+          "positive_absent_lower_ci": true,
+          "no_known_scenario_regression": false,
+          "no_known_top1_losses": false,
+          "passed": false
+        },
+        "guarded_tail5_both": {
+          "positive_absent_lower_ci": true,
+          "no_known_scenario_regression": true,
+          "no_known_top1_losses": true,
+          "passed": true
+        }
+      },
+      "limitation": "Simplified 250-query natural-product proxy across four scenarios; not the complete final 0.448 pipeline or a leaderboard estimate.",
+      "competition_submission": false
+    }
+  },
+  "next_promotion_gates": [
+    "Report de novo identity recovery separately from formula and fingerprint metrics.",
+    "Keep original 0.448 source immutable and .392 model hash blocked.",
+    "Use inferred formulas only in benchmark/hidden inference; oracle controls are runtime checks only.",
+    "Paired ablation on the exact final baseline across reference-visible, no-reference, PubChem-only and database-absent scenarios.",
+    "Check forward scoring at actual adducts and collision energies; explicitly report unsupported negative-adduct coverage.",
+    "Record candidate additions, top-1 losses, MRR changes and bootstrap uncertainty before a competition entry."
+  ],
+  "active_blocker": "Full matched-baseline validation version 3 remains QUEUED; separate simplified safety research is complete. No new leaderboard submission.",
+  "claim": "No winning score or leaderboard improvement is established. The new work is research, model training and a concrete candidate-generation experiment.",
+  "competition_submission_created": false,
+  "target_public_mrr25": 0.474,
+  "updated_at": "2026-10-19T17:00:01.113643+00:00",
+  "current_priority": "Complete paired validation using the original final ranking stages; do not infer a 0.474 leaderboard score from development metrics.",
+  "matched_validation_limitations": [
+    "Current mounted dataset versions need not match the historical 0.448 run.",
+    "Development panel is not an untouched leaderboard estimator.",
+    "Reference condition recovered from version 2; its checkpoint checksum was not captured, so cross-run checkpoint-byte equality is unverified."
+  ]
+}

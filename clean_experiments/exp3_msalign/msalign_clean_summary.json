@@ -1,0 +1,10 @@
+{
+  "model": "MSAlign Dual-Encoder (DreaMS 1024 -> Morgan 2048)",
+  "epochs": 5,
+  "sample_train_size": 10000,
+  "sample_val_size": 1000,
+  "final_val_mrr25": 0.3014,
+  "final_val_top1": 0.202,
+  "metric_identity_masking": true,
+  "device": "mps"
+}

@@ -1,0 +1,29 @@
+{
+ "mode": "apply",
+ "slot": 3,
+ "libmax_gate": 0.9,
+ "rows": 400,
+ "with_c3": 11,
+ "gated_libmax": 11,
+ "inserted": 0,
+ "already_top": 0,
+ "invalid": 0,
+ "skipped": 0,
+ "src_inserted": {},
+ "moved_from": {},
+ "changed_rows": 0,
+ "channel": {
+  "mols": 12,
+  "with_top": 11,
+  "from_b": 1,
+  "n_b": 172,
+  "err": 0,
+  "no_z": 0,
+  "over_budget": 0,
+  "sec": 1.2197108268737793
+ },
+ "base_sha256": "5c098f153b748a651757c5aea2f078a7d1d82cfb3ae89bd656c5cc81a203ce76",
+ "submission_sha256": "5c098f153b748a651757c5aea2f078a7d1d82cfb3ae89bd656c5cc81a203ce76",
+ "status": "applied",
+ "examples": []
+}

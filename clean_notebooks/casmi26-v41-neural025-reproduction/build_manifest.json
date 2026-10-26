@@ -1,0 +1,17 @@
+{
+  "source": "audits/2026-10-25-recovery/public_neural025/pubchem-neural025-lb-0-466.ipynb",
+  "source_sha256": "8f7ef05e9c3c25e817e3a0c1673941cf1f39a73da84b24834c8df610a64ee926",
+  "changed_original_code_cells": [
+    1,
+    9
+  ],
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "independent_accuracy_validation": false,
+  "evidence": "Reproduction of author-reported public recipe; original model/source hashes retained",
+  "notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "executable_source_sha256": "cb6adba4099313513f9bf3603758a82b77895fa1c623641bc09d58f225b677e1",
+  "kernel": "ravisinghiitbhu/casmi26-v41-neural025-reproduction",
+  "competition_submission": false,
+  "measured_public_score": null
+}

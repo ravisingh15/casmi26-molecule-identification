@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# CASMI26 workspace
+# Track code, notebooks and small metadata only. Competition data, model
+# weights, kernel outputs and research snapshots stay on disk but out of git.
+# ---------------------------------------------------------------------------
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Competition data / derived arrays / models
+data/raw/*
+!data/raw/README.md
+data/derived/
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Large runtime / third-party assets
+external/
+experiments/
+audits/
+kaggle_*/
+kaggle_generative_assets/
+ice_site/
+numba_cache/
+work/
+test_out/
+test_v850_output/
+
+# Archived runs and research output
+archive/
+
+# Generated artifacts (submissions, baselines, reports)
+artifacts/
+
+# Local secrets
+.env
+.env.*
+kaggle.json

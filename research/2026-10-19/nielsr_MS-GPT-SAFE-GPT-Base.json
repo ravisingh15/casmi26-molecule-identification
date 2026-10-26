@@ -1,0 +1,94 @@
+{
+  "_id": "6a6b32f4ad00899b80e6d6bb",
+  "id": "nielsr/MS-GPT-SAFE-GPT-Base",
+  "private": false,
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "pytorch",
+    "gpt2",
+    "chemistry",
+    "molecule-generation",
+    "safe",
+    "ms-gpt",
+    "arxiv:2607.23607",
+    "base_model:datamol-io/safe-gpt",
+    "base_model:finetune:datamol-io/safe-gpt",
+    "license:apache-2.0",
+    "text-generation-inference",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 183,
+  "likes": 0,
+  "modelId": "nielsr/MS-GPT-SAFE-GPT-Base",
+  "author": "nielsr",
+  "sha": "8d0560e93964a3344e724153c1bc83178d4a9d8f",
+  "lastModified": "2026-07-30T12:36:50.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "SAFEDoubleHeadsModel"
+    ],
+    "model_type": "gpt2"
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "library_name": "transformers",
+    "tags": [
+      "chemistry",
+      "molecule-generation",
+      "safe",
+      "gpt2",
+      "ms-gpt",
+      "arxiv:2607.23607"
+    ],
+    "base_model": "datamol-io/safe-gpt"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel",
+    "processor": "AutoTokenizer"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "232eb3b64af4988efe93f8ee0d78dc22294d9ac4",
+      "size": 1178
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "de9b21bb0b56b32429c393e52b655061032615f0",
+      "size": 919
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "de09b1521f1d2e98b57d8c1e1fa9f2587aaf5ef5",
+      "size": 132
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "blobId": "7770ca85d84b90d11686798913fc1d4d9616ef81",
+      "size": 349389357,
+      "lfs": {
+        "sha256": "d243f31837ec16c8d6653b8b18aa6225469fa6cbae6057ccaf93b46af46ca8a8",
+        "size": 349389357,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "a7e35ca3822494f507c15f135dbaaf9f4be2a386",
+      "size": 46319
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-07-30T11:18:12.000Z",
+  "usedStorage": 349389357
+}

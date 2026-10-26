@@ -1,0 +1,21 @@
+{
+  "base": {
+    "submission_ref": 57527167,
+    "verified_public_score": 0.464,
+    "kernel": "ravisinghiitbhu/casmi26-v23-n1-fivefold-frontier",
+    "executable_source_sha256": "b58109aa5de537f2049ace84034a08a8b17e875c1b9c65583c9f10d5f8f9f3fd",
+    "notebook_sha256": "b4940986ce33a1e2522708b3f9dd67f7f319395c71d4f7a7b1e7df29928bcea0",
+    "limits": "Retrieved current remote code matches local v23 executable source; hidden predictions unavailable."
+  },
+  "changed_original_code_cells": [
+    48,
+    57
+  ],
+  "evidence": "Public candidate-specific correction, bounded source diff and local behavioral tests",
+  "independent_accuracy_validation": false,
+  "notebook_sha256": "a519d9097e91a4346b158277788831255a714f91cfbd9ceefaf0eadaba0c3cea",
+  "executable_source_sha256": "d0d57d2f715c73fad22a91095d2f074ca43f24ebfcaf7fe5d7f16e4b56db5f60",
+  "kernel": "ravisinghiitbhu/casmi26-v40-candidate-evidence-fix",
+  "competition_submission": false,
+  "measured_public_score": null
+}

@@ -1,0 +1,21 @@
+{
+  "baseline_version": "v480",
+  "leaderboard_score": 0.454,
+  "submission_ref": 57423310,
+  "description": "CASMI26 Apex v480 C3R3 Sovereign (verified 0.454 personal best)",
+  "immutable": true,
+  "regressions_excluded": [
+    "dreamsfp_d2 in PubChem bank (dropped -0.007 in v495)",
+    "universal MetFrag-Lite forced on GLACIER (dropped -0.015 in v800)"
+  ],
+  "files": {
+    "casmi26-apex-v480-c3r3.ipynb": {
+      "size_bytes": 261740,
+      "sha256": "6fb433ff6a9a119eabc26eeb33aa8032fb248ce7e43b13e4b605ff6433357b63"
+    },
+    "kernel-metadata.json": {
+      "size_bytes": 1302,
+      "sha256": "391aa0982ece4dd72820a08897a1895872b8a21198f1fe108e0403e17303acc0"
+    }
+  }
+}

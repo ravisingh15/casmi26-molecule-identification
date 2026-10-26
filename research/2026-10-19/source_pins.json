@@ -1,0 +1,17 @@
+{
+  "frigid": {
+    "url": "https://github.com/coleygroup/FRIGID",
+    "head": "d242a2c06d671e0fb6fbc1a5b31f0e19e24b456d",
+    "observed_at": "2026-10-19"
+  },
+  "msgpt": {
+    "url": "https://github.com/VIKI623/MS-GPT",
+    "head": "f2c844e61f079051baf3014c33df5ba2f0524363",
+    "observed_at": "2026-10-19"
+  },
+  "ms2forge": {
+    "url": "https://github.com/huaqiyao/MS2forge",
+    "head": "466c554f77f1b50967937228001f4e994afa58e3",
+    "observed_at": "2026-10-19"
+  }
+}

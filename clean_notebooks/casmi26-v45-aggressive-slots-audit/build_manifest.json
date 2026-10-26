@@ -1,0 +1,25 @@
+{
+  "source_notebook": "clean_notebooks/casmi26-v41-neural025-reproduction/casmi26-v41-neural025-reproduction.ipynb",
+  "source_notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "frozen_source_sha256_before": "aa1a43cd050f5428cad36a82143555422bd897d1ae48ebfc733f90ce67b88743",
+  "frozen_source_sha256_after": "60d4a108024682abf3c60ebc9f98eab9739306d49416e8d9baa48741810f94c0",
+  "changes": [
+    "frozen cell 26: SLOTS_GENTLE [4,8,12,16,20] -> [2,4,6,8,10]",
+    "frozen cell 59: merge_audit.csv instrumentation (no behavior change)",
+    "wrapper cell 4: re-encoded FROZEN_B64 and updated FROZEN_SHA256"
+  ],
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "experiment": "always-aggressive PubChem slots vs v41 margin-gated slots",
+  "control": "v41 public LB 0.466",
+  "expected_panel_effect": {
+    "pubchem_present": 0.041,
+    "truly_novel": -0.006,
+    "library_present": -0.002,
+    "net": "<= +0.01 unless the hidden test is heavily PubChem-present"
+  },
+  "notebook_sha256": "153bf0465378554697328020ad159b54c1ca34e6fba0bb5a5387194d213fd53d",
+  "kernel": "ravisinghiitbhu/casmi26-v45-aggressive-slots-audit",
+  "competition_submission": true,
+  "measured_public_score": null
+}

@@ -1,0 +1,23 @@
+{
+ "mode": "rank2",
+ "key": "metric_identity",
+ "is_rerun": false,
+ "rows": 400,
+ "eligible": 12,
+ "inserted": 0,
+ "moved_from": {
+  "2": 1
+ },
+ "same_as_rank1": 11,
+ "no_eng": 0,
+ "invalid_x2": 0,
+ "already_rank2": 1,
+ "skipped": 388,
+ "changed_rows": 0,
+ "tail_dropped": 0,
+ "extra_twins_dropped": 0,
+ "base_sha256": "401aecd25a606cfe84b7e793a1a3a26c7b05b50e59e1ca1d9b9cf422e573516f",
+ "submission_sha256": "401aecd25a606cfe84b7e793a1a3a26c7b05b50e59e1ca1d9b9cf422e573516f",
+ "status": "applied",
+ "examples": []
+}

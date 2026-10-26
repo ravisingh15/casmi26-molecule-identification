@@ -1,0 +1,125 @@
+{
+  "protocol": "Portable-table development proxy; not an exact notebook reproduction. Relative-FP promotion gates and forward-model rescoring are unavailable. Same panel used for prior development.",
+  "variants": [
+    {
+      "pop_lambda": 0.25,
+      "np_bonus": 0,
+      "scenarios": {
+        "pubchem_only": {
+          "mrr25": 0.7143247474747475,
+          "top1": 0.572,
+          "promoted": 100,
+          "wrong_promotions": 0
+        },
+        "reference_in_other_libraries": {
+          "mrr25": 0.9796,
+          "top1": 0.964,
+          "promoted": 0,
+          "wrong_promotions": 0
+        },
+        "removed_from_both_databases": {
+          "mrr25": 0.36003809523809527,
+          "top1": 0.34,
+          "promoted": 0,
+          "wrong_promotions": 0
+        },
+        "structure_in_pool_no_reference": {
+          "mrr25": 0.9882352941176471,
+          "top1": 0.98,
+          "promoted": 0,
+          "wrong_promotions": 0
+        }
+      }
+    },
+    {
+      "pop_lambda": 0.35,
+      "np_bonus": 0,
+      "scenarios": {
+        "pubchem_only": {
+          "mrr25": 0.8425743589743591,
+          "top1": 0.768,
+          "promoted": 172,
+          "wrong_promotions": 0
+        },
+        "reference_in_other_libraries": {
+          "mrr25": 0.9736,
+          "top1": 0.952,
+          "promoted": 3,
+          "wrong_promotions": 3
+        },
+        "removed_from_both_databases": {
+          "mrr25": 0.35337142857142856,
+          "top1": 0.328,
+          "promoted": 6,
+          "wrong_promotions": 6
+        },
+        "structure_in_pool_no_reference": {
+          "mrr25": 0.9802352941176471,
+          "top1": 0.964,
+          "promoted": 4,
+          "wrong_promotions": 4
+        }
+      }
+    },
+    {
+      "pop_lambda": 0.25,
+      "np_bonus": 1.5,
+      "scenarios": {
+        "pubchem_only": {
+          "mrr25": 0.7615999999999999,
+          "top1": 0.632,
+          "promoted": 121,
+          "wrong_promotions": 0
+        },
+        "reference_in_other_libraries": {
+          "mrr25": 0.9796,
+          "top1": 0.964,
+          "promoted": 0,
+          "wrong_promotions": 0
+        },
+        "removed_from_both_databases": {
+          "mrr25": 0.36003809523809527,
+          "top1": 0.34,
+          "promoted": 0,
+          "wrong_promotions": 0
+        },
+        "structure_in_pool_no_reference": {
+          "mrr25": 0.9882352941176471,
+          "top1": 0.98,
+          "promoted": 0,
+          "wrong_promotions": 0
+        }
+      }
+    },
+    {
+      "pop_lambda": 0.35,
+      "np_bonus": 1.5,
+      "scenarios": {
+        "pubchem_only": {
+          "mrr25": 0.8904666666666667,
+          "top1": 0.844,
+          "promoted": 194,
+          "wrong_promotions": 0
+        },
+        "reference_in_other_libraries": {
+          "mrr25": 0.9736,
+          "top1": 0.952,
+          "promoted": 3,
+          "wrong_promotions": 3
+        },
+        "removed_from_both_databases": {
+          "mrr25": 0.35337142857142856,
+          "top1": 0.328,
+          "promoted": 6,
+          "wrong_promotions": 6
+        },
+        "structure_in_pool_no_reference": {
+          "mrr25": 0.9802352941176471,
+          "top1": 0.964,
+          "promoted": 4,
+          "wrong_promotions": 4
+        }
+      }
+    }
+  ]
+}

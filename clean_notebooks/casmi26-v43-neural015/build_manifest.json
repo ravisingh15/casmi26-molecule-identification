@@ -1,0 +1,10 @@
+{
+  "source": "audits/2026-10-25-recovery/public_neural025/pubchem-neural025-lb-0-466.ipynb",
+  "source_sha256": "8f7ef05e9c3c25e817e3a0c1673941cf1f39a73da84b24834c8df610a64ee926",
+  "neural_weight": 0.15,
+  "rrf_offset": 3.0,
+  "experiment_tag": "corrected_pubchem_fixed_neural_015",
+  "notebook_sha256": "f3fe002b657c6ab2ab4fc83723e22fadc16198fcfcefe4bf90b8408719a2d25f",
+  "executable_source_sha256": "d4a60de9de35cb7c0f5e203d975d553bb846ff5013efc1b9726d0bc0d497976a",
+  "kernel": "ravisinghiitbhu/casmi26-v43-neural015"
+}

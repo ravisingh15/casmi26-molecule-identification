@@ -1,0 +1,359 @@
+{
+  "protocol": "fixed-policy development replay; not clean CV",
+  "input_sha256": {
+    "panel.parquet": "93469d9bd7e51f9e0c2e891f59844a1ffc56c0921035110495b598c9b4e52eb3",
+    "main_candidates.parquet": "63854375ebd0f3242e31e31069363b497f1fd80a2bfcb3222ee69a848e74ae67",
+    "pubchem_candidates.parquet": "be20481af52e2b7485ed204685d88b71271bdc6a34a51c30c1745be1d42d1666"
+  },
+  "configuration": {
+    "pop_lambda": 0.25,
+    "np_bonus": 0.0
+  },
+  "limitations": [
+    "Public checkpoints and ranker features may have seen panel structures.",
+    "The panel contains 250 predominantly well-documented natural products.",
+    "Thresholds come from prior development on this same panel, so intervals do not correct selection bias.",
+    "Removing a database answer does not erase checkpoint exposure or close analogues.",
+    "ICEBERG/GLACIER rescoring and relative-FP gates are not present in the portable tables; this is not a submission reproduction.",
+    "PubChem-only removes the current answer from pool exclusion; archived np_eval.py removes all panel answers, giving different channel scores.",
+    "Unknown hidden novelty proportions prevent turning scenario scores into a predicted leaderboard score."
+  ],
+  "scenarios": {
+    "reference_in_other_libraries": {
+      "molecules": 250,
+      "main_candidate_recall": 1.0,
+      "union_top25_oracle_mrr_upper_bound": 1.0,
+      "policies": {
+        "main_only": {
+          "mrr25": 0.98,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0003999999999999999,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0009999999999999998
+          ],
+          "wins_vs_gentle": 2,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_only": {
+          "mrr25": 0.0,
+          "top1": 0.0,
+          "hit25": 0.0,
+          "delta_vs_gentle": -0.9796,
+          "paired_molecule_bootstrap_ci95": [
+            -0.992,
+            -0.9652000000000001
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 250
+        },
+        "fixed_gentle_slots": {
+          "mrr25": 0.9796,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "fixed_early_slots": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006019047619047619,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "fixed_promotion_s6_pop5_early_s5": {
+          "mrr25": 0.9796,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_first_when_library_below_0.9": {
+          "mrr25": 0.621,
+          "top1": 0.256,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.35860000000000003,
+          "paired_molecule_bootstrap_ci95": [
+            -0.3859025,
+            -0.33130000000000004
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 183
+        }
+      },
+      "promotion_decisions": {
+        "fired": 0,
+        "correct": 0,
+        "incorrect": 0
+      }
+    },
+    "structure_in_pool_no_reference": {
+      "molecules": 250,
+      "main_candidate_recall": 1.0,
+      "union_top25_oracle_mrr_upper_bound": 1.0,
+      "policies": {
+        "main_only": {
+          "mrr25": 0.9883076923076923,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": 7.239819004524889e-05,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.00021719457013574667
+          ],
+          "wins_vs_gentle": 1,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_only": {
+          "mrr25": 0.0,
+          "top1": 0.0,
+          "hit25": 0.0,
+          "delta_vs_gentle": -0.9882352941176471,
+          "paired_molecule_bootstrap_ci95": [
+            -0.998,
+            -0.9764705882352941
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 250
+        },
+        "fixed_gentle_slots": {
+          "mrr25": 0.9882352941176471,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "fixed_early_slots": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "fixed_promotion_s6_pop5_early_s5": {
+          "mrr25": 0.9882352941176471,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_first_when_library_below_0.9": {
+          "mrr25": 0.5182222222222221,
+          "top1": 0.044,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.47001307189542485,
+          "paired_molecule_bootstrap_ci95": [
+            -0.48301307189542486,
+            -0.4550261437908497
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 237
+        }
+      },
+      "promotion_decisions": {
+        "fired": 0,
+        "correct": 0,
+        "incorrect": 0
+      }
+    },
+    "pubchem_only": {
+      "molecules": 250,
+      "main_candidate_recall": 0.396,
+      "union_top25_oracle_mrr_upper_bound": 0.98,
+      "policies": {
+        "main_only": {
+          "mrr25": 0.3605333333333333,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.1414214285714286,
+          "paired_molecule_bootstrap_ci95": [
+            -0.15659369047619048,
+            -0.12567130952380953
+          ],
+          "wins_vs_gentle": 4,
+          "losses_vs_gentle": 142
+        },
+        "pubchem_only": {
+          "mrr25": 0.969,
+          "top1": 0.964,
+          "hit25": 0.976,
+          "delta_vs_gentle": 0.4670452380952381,
+          "paired_molecule_bootstrap_ci95": [
+            0.4185116071428572,
+            0.5137954166666666
+          ],
+          "wins_vs_gentle": 160,
+          "losses_vs_gentle": 1
+        },
+        "fixed_gentle_slots": {
+          "mrr25": 0.501954761904762,
+          "top1": 0.34,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "fixed_early_slots": {
+          "mrr25": 0.6345969696969698,
+          "top1": 0.34,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.13264220779220778,
+          "paired_molecule_bootstrap_ci95": [
+            0.11601758297258298,
+            0.1491555826118326
+          ],
+          "wins_vs_gentle": 141,
+          "losses_vs_gentle": 12
+        },
+        "fixed_promotion_s6_pop5_early_s5": {
+          "mrr25": 0.7143247474747475,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.21236998556998554,
+          "paired_molecule_bootstrap_ci95": [
+            0.1748324025974026,
+            0.24959554112554105
+          ],
+          "wins_vs_gentle": 101,
+          "losses_vs_gentle": 5
+        },
+        "pubchem_first_when_library_below_0.9": {
+          "mrr25": 0.7489350649350649,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.24698030303030305,
+          "paired_molecule_bootstrap_ci95": [
+            0.17329911796536798,
+            0.319357711038961
+          ],
+          "wins_vs_gentle": 142,
+          "losses_vs_gentle": 93
+        }
+      },
+      "promotion_decisions": {
+        "fired": 100,
+        "correct": 100,
+        "incorrect": 0
+      }
+    },
+    "removed_from_both_databases": {
+      "molecules": 250,
+      "main_candidate_recall": 0.396,
+      "union_top25_oracle_mrr_upper_bound": 0.396,
+      "policies": {
+        "main_only": {
+          "mrr25": 0.3605333333333333,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": 0.0004952380952380955,
+          "paired_molecule_bootstrap_ci95": [
+            9.523809523809523e-05,
+            0.001028571428571429
+          ],
+          "wins_vs_gentle": 4,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_only": {
+          "mrr25": 0.0,
+          "top1": 0.0,
+          "hit25": 0.0,
+          "delta_vs_gentle": -0.36003809523809527,
+          "paired_molecule_bootstrap_ci95": [
+            -0.41914523809523807,
+            -0.30353761904761917
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 99
+        },
+        "fixed_gentle_slots": {
+          "mrr25": 0.36003809523809527,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "fixed_early_slots": {
+          "mrr25": 0.35409696969696974,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005941125541125541,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009852236652236652,
+            -0.0028444444444444446
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 12
+        },
+        "fixed_promotion_s6_pop5_early_s5": {
+          "mrr25": 0.36003809523809527,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "pubchem_first_when_library_below_0.9": {
+          "mrr25": 0.1896969696969697,
+          "top1": 0.016,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.17034112554112554,
+          "paired_molecule_bootstrap_ci95": [
+            -0.19960186147186146,
+            -0.1422077922077922
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 93
+        }
+      },
+      "promotion_decisions": {
+        "fired": 0,
+        "correct": 0,
+        "incorrect": 0
+      }
+    }
+  }
+}

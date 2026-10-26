@@ -1,0 +1,23 @@
+{
+  "queries_evaluated": 250,
+  "baseline_mrr25": 0.9706,
+  "ranker_mrr25": 0.9693,
+  "delta_mrr25": -0.0013,
+  "baseline_top1": 0.952,
+  "ranker_top1": 0.952,
+  "wins": 2,
+  "losses": 3,
+  "ties": 245,
+  "features_used": [
+    "base_rr",
+    "raw_score",
+    "global_z",
+    "intra_form_z",
+    "pop",
+    "is_np",
+    "pc_present",
+    "pc_fpnet",
+    "lib_max"
+  ],
+  "conclusion": "Baseline preserved"
+}

@@ -1,0 +1,62 @@
+{
+  "reference_in_other_libraries": {
+    "total_queries": 250,
+    "in_pubchem_universe": 246,
+    "in_main_candidate_pool": 250,
+    "in_top60_shortlist": 250,
+    "in_top25_final": 250,
+    "at_rank1": 231,
+    "failure_modes": {
+      "absent_from_universe": 4,
+      "lost_in_pool_generation": 0,
+      "lost_in_top60_shortlist": 0,
+      "lost_in_top25": 0,
+      "rank_confusion_2_to_25": 19
+    },
+    "rank1_error_causes": {
+      "intra_formula_isomer": 19,
+      "different_formula": 0,
+      "target_absent_from_top25": 0
+    }
+  },
+  "structure_in_pool_no_reference": {
+    "total_queries": 250,
+    "in_pubchem_universe": 246,
+    "in_main_candidate_pool": 250,
+    "in_top60_shortlist": 250,
+    "in_top25_final": 250,
+    "at_rank1": 238,
+    "failure_modes": {
+      "absent_from_universe": 4,
+      "lost_in_pool_generation": 0,
+      "lost_in_top60_shortlist": 0,
+      "lost_in_top25": 0,
+      "rank_confusion_2_to_25": 12
+    },
+    "rank1_error_causes": {
+      "intra_formula_isomer": 12,
+      "different_formula": 0,
+      "target_absent_from_top25": 0
+    }
+  },
+  "structure_removed_from_pool": {
+    "total_queries": 250,
+    "in_pubchem_universe": 246,
+    "in_main_candidate_pool": 99,
+    "in_top60_shortlist": 99,
+    "in_top25_final": 99,
+    "at_rank1": 85,
+    "failure_modes": {
+      "absent_from_universe": 4,
+      "lost_in_pool_generation": 148,
+      "lost_in_top60_shortlist": 0,
+      "lost_in_top25": 0,
+      "rank_confusion_2_to_25": 14
+    },
+    "rank1_error_causes": {
+      "intra_formula_isomer": 14,
+      "different_formula": 0,
+      "target_absent_from_top25": 151
+    }
+  }
+}

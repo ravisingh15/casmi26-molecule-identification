@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-22",
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "daily_submissions_used": 0,
+  "daily_submissions_max": 5,
+  "daily_reset_time_ist": "2026-10-23 05:30:00 IST",
+  "active_evaluations": [
+    {
+      "name": "v22 N1 Challenger",
+      "kernel": "ravisinghiitbhu/casmi26-v22-n1-challenger",
+      "submitted_at_ist": "2026-10-22 10:59:07 IST",
+      "expected_completion_ist": "2026-10-22 11:20:00 IST",
+      "expected_score": 0.463,
+      "description": "Public 0.463 SOTA (Ahmed Berat Özer v22 / flexonafft v47): Joint ICE + Proxy GL on N1 treatment rows + rel>150 gate + E2R2",
+      "watcher_task": "task-158 (submit_v22_when_ready.py)"
+    }
+  ],
+  "completed_yesterday": [
+    {"ref": 57467819, "name": "v481", "score": 0.454, "finding": "Clean 2-engine baseline without community regressions"},
+    {"ref": 57469801, "name": "v482", "score": 0.448, "finding": "Isolated single-fold FPNet regression (-0.006)"},
+    {"ref": 57472797, "name": "v483", "score": 0.436, "finding": "Simulated fppair in Engine 2 regression (-0.012)"},
+    {"ref": 57483531, "name": "v600", "score": 0.443, "finding": "Purging rel>150 gate to rel>600 starved PubChem recall (-0.011)"},
+    {"ref": 57483631, "name": "v650", "score": 0.443, "finding": "Continuous alpha ramp + NP_BONUS 2.5 failed to improve on v600"}
+  ],
+  "roadmap": [
+    "1. Complete v22 N1 Challenger run and submit (target 0.463)",
+    "2. Incorporate LOTUS + NPAtlas natural product candidate block (targets Class 2/3 retrieval blindness)",
+    "3. Fold-safe 5-model FPNet ensemble in PubChem channel"
+  ]
+}

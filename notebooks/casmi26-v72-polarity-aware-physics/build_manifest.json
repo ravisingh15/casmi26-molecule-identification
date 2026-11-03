@@ -1,0 +1,25 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v72-polarity-aware-physics",
+  "kernel_title": "casmi26-v72-polarity-aware-physics",
+  "source_notebook": "notebooks/casmi26-v71-symmetric-dual-neural/casmi26-v71-symmetric-dual-neural.ipynb",
+  "source_sha256": "b1eed2208c49feaa76b97b555c488c092272e06f55c2766287c44b01932fafa3",
+  "output_notebook": "notebooks/casmi26-v72-polarity-aware-physics/casmi26-v72-polarity-aware-physics.ipynb",
+  "output_sha256": "38baa1f520a4085f3c33081d073b76f024d0e209b5c6ca9ee5f09739a0af8fa3",
+  "w_public": 0.35,
+  "w_ours": 0.65,
+  "lib_hit_gate": 0.8,
+  "post_hash": "bf3d5298fa4faf52fdb1b6557dffe782535d8e84bb77f393c9a8ad01e1d2baca",
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "bgunshui/casmi26-scorer-train-public"
+  ]
+}

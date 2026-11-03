@@ -14,7 +14,7 @@ The repository keeps two layers separate:
 
 | Item | Location | Status |
 |---|---|---|
-| Active Polarity-Aware Physics (v72) | [`notebooks/casmi26-v72-polarity-aware-physics/`](notebooks/casmi26-v72-polarity-aware-physics/) | Polarity-Aware Negative Carrier Rescoring ([M-H]-, [M+HCOO]-) + Unblocked GLACIER-NaN Gate + Symmetric Dual-Space Neural Ensemble + Zero-Dedup; **Pushed to Kaggle GPU** |
+| Active Polarity-Aware Physics (v72) | [`notebooks/casmi26-v72-polarity-aware-physics/`](notebooks/casmi26-v72-polarity-aware-physics/) | Polarity-Aware Negative Carrier Rescoring ([M-H]-, [M+HCOO]-) + Unblocked GLACIER-NaN Gate + Symmetric Dual-Space Neural Ensemble + Zero-Dedup; **Submitted to LB** (ref 57940937, scoring in progress) |
 | Active Symmetric Dual Neural (v71) | [`notebooks/casmi26-v71-symmetric-dual-neural/`](notebooks/casmi26-v71-symmetric-dual-neural/) | Symmetrical dual-space neural ensemble (0.35 public + 0.65 converged scorer across primary AND outsider candidates) + LIB_HIT_GATE 0.80 + Locked Rank 1 + Zero-Dedup; **Submitted to LB** (ref 57939001, scoring in progress) |
 | Active Dual Neural Ensemble (v70) | [`notebooks/casmi26-v70-dual-neural-sota/`](notebooks/casmi26-v70-dual-neural-sota/) | v62 SOTA (0.479 base + strict zero-dedup) + Dual-Model Neural Ensemble (sanpier v1 0.35 + bgunshui converged 0.65) on ranks 2–25 + protected Rank 1; **Submitted to LB** (ref 57934466, scoring in progress) |
 | Decommissioned Dual-Channel De Novo (v69) | [`notebooks/casmi26-v69-dual-channel-sota/`](notebooks/casmi26-v69-dual-channel-sota/) | FP-seeded candidate pool derivation channel; **Scored 0.431** (ref 57915754, regression caused by decoy dilution of in-pool candidates) |

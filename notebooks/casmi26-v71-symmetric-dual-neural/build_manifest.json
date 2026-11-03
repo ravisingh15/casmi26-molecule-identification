@@ -1,0 +1,24 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v71-symmetric-dual-neural",
+  "kernel_title": "casmi26-v71-symmetric-dual-neural",
+  "source_notebook": "notebooks/casmi26-v70-dual-neural-sota/casmi26-v70-dual-neural-sota.ipynb",
+  "source_sha256": "88a67a9221a92a07e8f114947cd9ca44a076bcbc7565d191e537980355eb443d",
+  "output_notebook": "notebooks/casmi26-v71-symmetric-dual-neural/casmi26-v71-symmetric-dual-neural.ipynb",
+  "output_sha256": "b1eed2208c49feaa76b97b555c488c092272e06f55c2766287c44b01932fafa3",
+  "w_public": 0.35,
+  "w_ours": 0.65,
+  "lib_hit_gate": 0.8,
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "kernel_sources": [
+    "bgunshui/casmi26-scorer-train-public"
+  ]
+}

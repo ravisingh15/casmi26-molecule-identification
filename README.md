@@ -14,6 +14,7 @@ The repository keeps two layers separate:
 
 | Item | Location | Status |
 |---|---|---|
+| Active Tri-Modal PMD Physics (v73) | [`notebooks/casmi26-v73-tri-modal-pmd-physics/`](notebooks/casmi26-v73-tri-modal-pmd-physics/) | Tri-Modal Orthogonal Neural Ensembling (0.425 sanpier v1 + 0.425 bgunshui converged + 0.150 miaoyu PMD_FPNet ResNet-MLP) across primary and outsider candidates + Polarity-Aware Physics ([M-H]-, [M+HCOO]-) + LIB_HIT_GATE 0.80 + Locked Rank 1 + Zero-Dedup; **Pushed to Kaggle GPU** (running commit) |
 | Active Polarity-Aware Physics (v72) | [`notebooks/casmi26-v72-polarity-aware-physics/`](notebooks/casmi26-v72-polarity-aware-physics/) | Polarity-Aware Negative Carrier Rescoring ([M-H]-, [M+HCOO]-) + Unblocked GLACIER-NaN Gate + Symmetric Dual-Space Neural Ensemble + Zero-Dedup; **Submitted to LB** (ref 57940937, scoring in progress) |
 | Active Symmetric Dual Neural (v71) | [`notebooks/casmi26-v71-symmetric-dual-neural/`](notebooks/casmi26-v71-symmetric-dual-neural/) | Symmetrical dual-space neural ensemble (0.35 public + 0.65 converged scorer across primary AND outsider candidates) + LIB_HIT_GATE 0.80 + Locked Rank 1 + Zero-Dedup; **Submitted to LB** (ref 57939001, scoring in progress) |
 | Active Dual Neural Ensemble (v70) | [`notebooks/casmi26-v70-dual-neural-sota/`](notebooks/casmi26-v70-dual-neural-sota/) | v62 SOTA (0.479 base + strict zero-dedup) + Dual-Model Neural Ensemble (sanpier v1 0.35 + bgunshui converged 0.65) on ranks 2–25 + protected Rank 1; **Scored 0.477** (ref 57934466) |

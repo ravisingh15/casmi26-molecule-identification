@@ -1,0 +1,26 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v73-tri-modal-pmd-physics",
+  "kernel_title": "casmi26-v73-tri-modal-pmd-physics",
+  "source_notebook": "notebooks/casmi26-v72-polarity-aware-physics/casmi26-v72-polarity-aware-physics.ipynb",
+  "source_sha256": "38baa1f520a4085f3c33081d073b76f024d0e209b5c6ca9ee5f09739a0af8fa3",
+  "output_notebook": "notebooks/casmi26-v73-tri-modal-pmd-physics/casmi26-v73-tri-modal-pmd-physics.ipynb",
+  "output_sha256": "3455a6b5c537cb8f563b791d08c0d165e9e769d19a7bf3b8157826b26b0f694e",
+  "w_public": 0.425,
+  "w_ours": 0.425,
+  "w_pmd": 0.15,
+  "lib_hit_gate": 0.8,
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel",
+    "miaoyu/pmd-fpnet-casmi26"
+  ],
+  "kernel_sources": [
+    "bgunshui/casmi26-scorer-train-public"
+  ]
+}

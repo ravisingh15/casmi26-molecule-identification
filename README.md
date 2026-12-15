@@ -1,5 +1,7 @@
 # CASMI 2026 — Molecule Identification from Mass Spectra
 
+![CASMI 2026 Solution Card](docs/assets/casmi26-solution-card.jpg)
+
 Production research codebase and reproducible submission pipeline for the [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) Kaggle competition (ranking up to 25 candidate molecular structures for 400 unknown natural products from MS/MS spectra, adducts, collision energies, and precursor masses under **MRR@25**).
 
 For full architectural details, zero-leakage validation methodology, and experimental ablations, see [SOLUTION_WRITEUP.md](SOLUTION_WRITEUP.md).

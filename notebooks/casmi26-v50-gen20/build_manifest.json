@@ -1,0 +1,38 @@
+{
+  "source_notebook": "notebooks/casmi26-v41-neural025-reproduction/casmi26-v41-neural025-reproduction.ipynb",
+  "source_notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "source_frozen_sha256": "aa1a43cd050f5428cad36a82143555422bd897d1ae48ebfc733f90ce67b88743",
+  "frozen_sha256": "fac1be2c33069154fe050eb91dab376bcde31d0c13d0a5e5c97877afbbea6be9",
+  "changes": [
+    "frozen cell 36: both EngineCfg(generate=True) -> gen_n_analog=20, gen_max_total=300",
+    "frozen cell 37: docstring mentions the new engine cfg",
+    "outer cells 0/1: describe the v50 generation experiment",
+    "outer cell 9: heading now says fixed 0.25 fusion",
+    "outer cell 10: experiment tag changed to v50_gen20_stage"
+  ],
+  "engine": {
+    "generate": true,
+    "gen_n_analog": 20,
+    "gen_max_total": 300,
+    "gen_max_per_parent": 60,
+    "gen_min_sim": 0.3
+  },
+  "control": "v41 public LB 0.466",
+  "evidence": {
+    "panel_molecules": 250,
+    "generation_recall": {
+      "6": "105/250",
+      "12": "122/250",
+      "20": "135/250",
+      "30": "143/250"
+    },
+    "extra_truths_at_20": 30,
+    "extra_truths_beyond_cap_300": 0,
+    "replay": "experiments/generation_ranker_replay/sweep_k6_k20.jsonl",
+    "class2": "experiments/generation_ranker_replay/class2_k6_k20.jsonl"
+  },
+  "notebook_sha256": "2f62a8828430e30e65c23239594a992a9e70a092252a998b0d8070ec86750f9b",
+  "kernel": "ravisinghiitbhu/casmi26-v50-gen20",
+  "competition_submission": false,
+  "measured_public_score": null
+}

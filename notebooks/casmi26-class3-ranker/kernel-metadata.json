@@ -1,0 +1,18 @@
+{
+  "id": "ravisinghiitbhu/casmi26-class3-ranker",
+  "title": "casmi26-class3-ranker",
+  "code_file": "submission.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "ravisinghiitbhu/casmi26-curated-np-bank",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ]
+}

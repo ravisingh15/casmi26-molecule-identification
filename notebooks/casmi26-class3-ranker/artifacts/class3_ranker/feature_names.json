@@ -1,0 +1,15 @@
+[
+  "parent_similarity",
+  "parent_rank",
+  "n_parents_generating",
+  "tanimoto_to_parent",
+  "mass_delta",
+  "n_steps",
+  "mw",
+  "clogp",
+  "tpsa",
+  "hbd",
+  "hba",
+  "rotatable_bonds",
+  "ring_count"
+]

@@ -1,7 +1,8 @@
 # ---------------------------------------------------------------------------
 # CASMI26 workspace
 # Track code, notebooks and small metadata only. Competition data, model
-# weights, kernel outputs and research snapshots stay on disk but out of git.
+# weights, kernel outputs, agent scratch notes and third-party dumps stay
+# on disk but out of git.
 # ---------------------------------------------------------------------------
 
 # Python
@@ -36,6 +37,7 @@ data/derived/
 *.ckpt
 *.safetensors
 *.h5
+*.joblib
 *.zip
 *.tar
 *.tar.gz
@@ -51,6 +53,48 @@ numba_cache/
 work/
 test_out/
 test_v850_output/
+
+# Root runtime outputs & downloaded leaderboard snapshots
+/baseline_submission.csv
+/submission.csv
+/bootstrap.log
+/candidate_audit.csv
+/candidate_audit.json
+/e004_candidate_inputs.json
+/e004_verification.json
+/eng_lists.json
+/enveda-CASMI26-*
+/execution_receipt.json
+/experiment_audit*
+/experiment_verification.json
+/external_reference_*/
+
+# Agent/scratch notes & ad-hoc Kaggle probes
+.agents/
+/TEST_INFRA.md
+/TEST_READY.md
+/kaggle/
+
+# Third-party community dumps & downloaded model/asset directories
+research/public_assets/
+research/public_dec/
+research/community_kernels/
+
+# Unsubmitted scratch notebooks, builders, and tests
+notebooks/casmi26-v51-gen20-consensus/
+notebooks/casmi26-v52-gen30/
+notebooks/casmi26-v53-gen30-consensus/
+notebooks/casmi26-v76-grandmaster-ensemble/
+notebooks/casmi26-v77-grandmaster-ensemble/
+pipelines/build_v51_gen20_consensus.py
+pipelines/build_v52_gen30.py
+pipelines/build_v53_gen30_consensus.py
+pipelines/build_v76_winner.py
+pipelines/build_v77_winner.py
+src/casmi26/v76_ensemble.py
+src/casmi26/v77_ensemble.py
+tests/test_v76_winner.py
+tests/test_v77_winner.py
 
 # Experiments keep code and small summaries; data/model files are ignored above.
 experiments/*

@@ -1,0 +1,21 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v68-hybrid-denovo",
+  "kernel_title": "casmi26-v68-hybrid-denovo",
+  "source_notebook": "notebooks/casmi26-v67-denovo/casmi26-v67-denovo.ipynb",
+  "source_sha256": "9791c7a7ad6aec1a6005593d04bfaae86a7022349730b7d01ac9fd0ebf7ab523",
+  "output_notebook": "notebooks/casmi26-v68-hybrid-denovo/casmi26-v68-hybrid-denovo.ipynb",
+  "output_sha256": "4befcbca5735a94129e8bb535b579b720985a977c4550de225a80a2007279aaa",
+  "gen_n_analog": 30,
+  "gen_max_total": 300,
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel",
+    "ravisinghiitbhu/casmi26-curated-np-bank"
+  ]
+}

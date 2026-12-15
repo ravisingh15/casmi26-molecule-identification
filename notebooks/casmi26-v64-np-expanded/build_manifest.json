@@ -1,0 +1,20 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v64-np-expanded",
+  "kernel_title": "casmi26-v64-np-expanded",
+  "source_notebook": "notebooks/casmi26-v63-r1-promoter/casmi26-v63-r1-promoter.ipynb",
+  "source_sha256": "630392aba08c8cb1046bdaa299f33d185066b9e89be6d520f46ab086d171cf45",
+  "output_notebook": "notebooks/casmi26-v64-np-expanded/casmi26-v64-np-expanded.ipynb",
+  "output_sha256": "daf049961195c96a33507559a7380d57df365e61352fe54becab1ae860d97916",
+  "outsiders_sha256": "8838bc472048322eeae6c1cbb97e618555fe599ff5eb8e73dc2aa2b22cca3380",
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel",
+    "ravisinghiitbhu/casmi26-curated-np-bank"
+  ]
+}

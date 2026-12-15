@@ -1,45 +1,29 @@
 # Pipelines
 
-Notebook builders live here. Each builder reads a frozen source notebook, applies a small deterministic patch,
-re-encodes the frozen payload and writes the notebook, kernel metadata and build manifest.
+Deterministic notebook builders for CASMI 2026 submissions. Every builder reads an upstream base notebook, embeds or patches target cells using [`src/casmi26/notebook_builder.py`](../src/casmi26/notebook_builder.py), compiles all cells, and writes the notebook, `kernel-metadata.json`, and `build_manifest.json` with SHA-256 provenance.
 
-```
-pipelines/
-├── build_v46_submit.py              active submission builder
-├── experimental/
-│   └── build_v47_pop4.py            next candidate (popularity threshold 4, not built)
-└── archive/                         historical builders (v2 through v46)
-```
+## Active Builder
 
-## Active builder
+| Builder | Target | Status |
+|---|---|---|
+| [`build_v75_winner.py`](build_v75_winner.py) | `notebooks/casmi26-v75-grandmaster-ensemble/` | Best submitted entry (`0.483` Public / `0.398` Private LB) |
 
 ```bash
-python pipelines/build_v46_submit.py          # write
-python pipelines/build_v46_submit.py --check  # verify checked-in bytes
+python pipelines/build_v75_winner.py          # rebuild notebook, metadata, and manifest
+python pipelines/build_v75_winner.py --check  # verify byte-exact match on disk
 ```
 
-Inputs:
+## Milestone Builders
 
-- source: `notebooks/casmi26-v41-neural025-reproduction/`
-- output: `notebooks/casmi26-v46-submit/`
+- `build_v70_dual_neural_sota.py` – `build_v73_tri_modal_pmd_physics.py`: symmetric dual-neural, negative-carrier physics, and tri-modal `PMD_FPNet` pipelines.
+- `build_v62_midx_dedup.py` – `build_v69_dual_channel.py`: strict `InChIKey14` zero-duplicate enforcement, 1.125M NP Bank retrieval, calibrated response surface, and *de novo* generation ablations.
+- `build_v54_variant_m.py` – `build_v61_isomer_ranker.py`: Variant M reproduction, physical rescoring overlays, and isomer ranker variants.
+- `build_v46_submit.py` – `build_v50_generation.py`: PubChem slot/threshold gates, consensus tail, and generation budget ablations on the frozen `v41` base.
+- `build_class3_submission.py` / `update_derive_hybrid.py`: Class-3 ranker packaging and hybrid derivation helpers.
+- `archive/`: historical `v2`–`v46` builders retained for provenance.
 
-The builder uses [`src/casmi26/notebook_builder.py`](../src/casmi26/notebook_builder.py) for frozen-payload
-encoding, hash replacement, JSON writing and syntax checks. Keep new builders on the same helpers.
+## Conventions
 
-## Experimental
-
-`build_v47_pop4.py` tests a lower popularity threshold (`top_pop >= 4`) and forces the full visible audit path.
-It writes to `notebooks/experimental/` and is deliberately not part of the active submission loop.
-
-## Archive
-
-Historical builders are kept for provenance. They were written against the old top-level `kaggle_submission_*`
-and `clean_notebooks/` layout; path strings have been updated to the new `archive/kaggle_runs/` and
-`notebooks/archive/versions/` locations. They are not expected to be part of routine development.
-
-Conventions for new builders:
-
-1. Resolve `ROOT` from `Path(__file__)`, never from the current working directory.
-2. Use `casmi26.paths` for canonical data/notebook locations.
-3. Reuse the frozen-notebook helpers and verify hashes before writing.
-4. Emit a manifest with source, change list, kernel and output SHA-256.
+1. Resolve paths from [`casmi26.paths`](../src/casmi26/paths.py) or `Path(__file__)`, never from the working directory.
+2. Validate every generated cell with `compile_notebook` before writing.
+3. Support `--check` to assert deterministic reproducibility against disk artifacts.

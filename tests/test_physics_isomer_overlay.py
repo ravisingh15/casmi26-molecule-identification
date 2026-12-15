@@ -8,7 +8,7 @@ from casmi26 import physics_isomer_ranker as pir
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def run_overlay_test():
+def test_physics_isomer_overlay():
     v40_dir = ROOT / "audits/2026-10-25-recovery/v40_out"
     sub_path = v40_dir / "submission.csv"
     assert sub_path.exists(), "v40 submission.csv missing"

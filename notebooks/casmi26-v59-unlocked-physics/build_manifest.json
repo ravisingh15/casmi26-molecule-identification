@@ -1,0 +1,16 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v59-unlocked-physics",
+  "source_base": "notebooks/casmi26-v57-adaptive-physics/casmi26-v57-adaptive-physics.ipynb",
+  "patches_applied": [
+    "clean_0477_baseline_rescue0",
+    "direct_physical_rescoring_on_custom_0477",
+    "combined_evidence_pool_zero_evidence_mismatch",
+    "frag_on_v2_disabled_preserving_all_swaps",
+    "decisive_margin_override_on_neural_cosine"
+  ],
+  "invariants": {
+    "library_shield_lib_max": 0.87,
+    "preserves_all_physical_swaps": true,
+    "preserves_leader_moves": true
+  }
+}

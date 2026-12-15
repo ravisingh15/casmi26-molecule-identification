@@ -1,0 +1,15 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v58-direct-physics",
+  "source_base": "notebooks/casmi26-v57-adaptive-physics/casmi26-v57-adaptive-physics.ipynb",
+  "patches_applied": [
+    "direct_physical_rescoring_on_custom_0477",
+    "frag_on_v2_disabled_to_preserve_all_adjacent_swaps",
+    "strong_margin_physical_override_on_neural_cosine",
+    "adaptive_peak_count_spectrum_gate"
+  ],
+  "invariants": {
+    "library_shield_lib_max": 0.87,
+    "preserves_all_physical_swaps": true,
+    "preserves_leader_moves": true
+  }
+}

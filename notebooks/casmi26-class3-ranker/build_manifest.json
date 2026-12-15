@@ -1,0 +1,13 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-class3-ranker",
+  "submission_notebook_sha256": "a187597fd81071943f5ca49e6612362c90a2b1dcaad8e914cdc9a3cb060295de",
+  "kernel_metadata_sha256": "687d9f9863fb4396b8989a0dc40e862f31c98515641bb8c6a870634e02f64823",
+  "model_artifact_sha256": "525665b86e969261dceb28881bbd8068a0252b4d4855be6d1367ebb16fe748d1",
+  "dataset_sources": [
+    "ravisinghiitbhu/casmi26-curated-np-bank",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ]
+}

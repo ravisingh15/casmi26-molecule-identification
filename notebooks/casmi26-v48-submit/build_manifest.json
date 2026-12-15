@@ -1,0 +1,35 @@
+{
+  "source_notebook": "notebooks/casmi26-v41-neural025-reproduction/casmi26-v41-neural025-reproduction.ipynb",
+  "source_notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "frozen_source_sha256_before": "aa1a43cd050f5428cad36a82143555422bd897d1ae48ebfc733f90ce67b88743",
+  "frozen_source_sha256_after": "35ef36209a6133cd2aa5f8b465e3dd43da555ae2b16d9fd93e38f6204b213f63",
+  "changes": [
+    "frozen cell 43: slots = AGGRESSIVE if rel > 600 or top_pop >= 5 else GENTLE",
+    "frozen cell 43: S_TAU, POP_TAU = 4.0, 8.0 (was 6.0, 5.0)",
+    "wrapper cell 4: re-encoded FROZEN_B64 and updated FROZEN_SHA256"
+  ],
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "promotion": {
+    "s_tau": 4.0,
+    "pop_tau": 8.0,
+    "rel_promotion": 150.0
+  },
+  "slot_gate": {
+    "rel_threshold": 600.0,
+    "top_pop_threshold": 5.0
+  },
+  "experiment": "lower PubChem promotion threshold on top of v46 slots",
+  "control": "v41 public LB 0.466",
+  "panel_replay_vs_v41": {
+    "pubchem_only": 0.1416,
+    "reference_in_other_libraries": -0.014,
+    "structure_in_pool_no_reference": -0.016,
+    "removed_from_both_databases": -0.008
+  },
+  "caveat": "Portable panel replay omits the raw-channel rel>150 promotion; gate diagnostics show the incremental S>4/pop>=8 promotions are 84/84 correct on the PubChem cohort, so the replay delta is an upper bound on the incremental transfer.",
+  "notebook_sha256": "34c58cb9ba3406e96c8291014c1a201807a34fb9c416622fcd00970d05fe600f",
+  "kernel": "ravisinghiitbhu/casmi26-v48-submit",
+  "competition_submission": false,
+  "measured_public_score": null
+}

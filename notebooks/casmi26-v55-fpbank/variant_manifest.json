@@ -1,0 +1,19 @@
+{
+  "base": "notebooks/casmi26-v49-submit/casmi26-v49-submit.ipynb",
+  "frozen_bytes": 373740,
+  "frozen_sha256": "f5fdedde794988644f7527f01e5b046158fd2ed0d8951e370cfcea93fd0a4e6f",
+  "pipeline_patches": [
+    "fpbank2:cell37"
+  ],
+  "outer_patches": [],
+  "description": "v49 + main-engine FP bank [full1, fold0] (2-model ensemble)",
+  "datasets": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner"
+  ]
+}

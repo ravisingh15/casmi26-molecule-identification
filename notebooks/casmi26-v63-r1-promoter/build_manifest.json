@@ -1,0 +1,17 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v63-r1-promoter",
+  "kernel_title": "casmi26-v63-r1-promoter",
+  "source_sha256": "95097119fab0ed4bdb61a39799d5db494480fafe41e073c18b192e4d492b2bf3",
+  "notebook_sha256": "630392aba08c8cb1046bdaa299f33d185066b9e89be6d520f46ab086d171cf45",
+  "datasets": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "notes": "v63: v62 SOTA + Conservative Intra-Formula Rank-1 Tie-Breaker."
+}

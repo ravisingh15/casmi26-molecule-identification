@@ -1,0 +1,17 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v62-midx-dedup",
+  "kernel_title": "casmi26-v62-midx-dedup",
+  "source_sha256": "e1a63709c2d39cf6024338898b39d1f0a0db25587142bb4f0a91192bd81b9b81",
+  "notebook_sha256": "95097119fab0ed4bdb61a39799d5db494480fafe41e073c18b192e4d492b2bf3",
+  "datasets": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel"
+  ],
+  "notes": "v62: 0.479 Base + Strict InChIKey14 Zero-Duplicate Constraint across all fill stages."
+}

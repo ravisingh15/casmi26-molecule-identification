@@ -1,40 +1,28 @@
 # Notebooks
 
-```
-notebooks/
-├── casmi26-v41-neural025-reproduction/   frozen base (public LB 0.466)
-├── casmi26-v46-submit/                   active submission kernel
-└── archive/
-    ├── public/                           public/community notebooks kept for reference
-    └── versions/                         v38–v46 development notebooks
-```
+Generated Kaggle submission notebooks and pinned upstream bases.
 
-Each active kernel folder contains:
+Each kernel directory contains:
+- `<kernel>.ipynb` — generated notebook (rebuild via `pipelines/`; do not hand-edit)
+- `kernel-metadata.json` — Kaggle API push configuration (`enable_gpu=true`, `enable_internet=false`)
+- `build_manifest.json` — pinned input SHA-256 hashes and dataset inventory (where built by `pipelines/`)
 
-- `<kernel>.ipynb` — generated notebook (do not hand-edit);
-- `kernel-metadata.json` — Kaggle push metadata;
-- `build_manifest.json` — source hashes, builder changes and output hash.
+## Key Kernels
 
-## Active notebooks
-
-| Kernel | Built by | Purpose |
+| Kernel | Built By | Role |
 |---|---|---|
-| `casmi26-v41-neural025-reproduction` | historical | Frozen reference implementation; base payload for `v46`. |
-| `casmi26-v46-submit` | [`pipelines/build_v46_submit.py`](../pipelines/build_v46_submit.py) | Active submission: v41 + popularity-gated aggressive PubChem slots. |
+| `casmi26-v75-grandmaster-ensemble` | [`pipelines/build_v75_winner.py`](../pipelines/build_v75_winner.py) | **Final best submission** (`ref 59854005`: `0.483` Public / `0.398` Private LB) |
+| `casmi26-v74-silver0532` | upstream base | Pinned upstream multi-stage base (`v66ag` + `e160` + `c2a` + `neon17`) consumed by `build_v75_winner.py` |
+| `casmi26-v70-dual-neural-sota` .. `casmi26-v73-tri-modal-pmd-physics` | `pipelines/build_v70..v73*.py` | Dual-neural, polarity-aware physics, and tri-modal `PMD_FPNet` submissions |
+| `casmi26-v62-midx-dedup` .. `casmi26-v69-dual-channel-sota` | `pipelines/build_v62..v69*.py` | `InChIKey14` zero-dedup, 1.125M NP Bank integration, calibrated priors, and *de novo* ablations |
+| `casmi26-v54-variant-m` .. `casmi26-v61-isomer-ranker` | `pipelines/build_v54..v61*.py` | Variant M frontier, physics overlays, and hard-negative isomer experiments |
+| `casmi26-v46-submit` .. `casmi26-v50-gen20` | `pipelines/build_v46..v50*.py` | PubChem slot/threshold gates, consensus tail, and analogue-generation ablations |
+| `casmi26-v41-neural025-reproduction` | historical base | Frozen base payload for `v46`–`v50` |
+| `casmi26-class3-ranker` | [`pipelines/build_class3_submission.py`](../pipelines/build_class3_submission.py) | Standalone Class-3 scaffold ranker packaging target |
+| `archive/` | historical | Pre-reorganization development and public reference notebooks |
 
-Rebuild and verify:
+Verify the active `v75` notebook deterministically:
 
 ```bash
-python pipelines/build_v46_submit.py          # write notebook + metadata + manifest
-python pipelines/build_v46_submit.py --check  # byte-identical check
+python pipelines/build_v75_winner.py --check
 ```
-
-`v46` embeds `v41` as a base64 frozen payload. The builder edits frozen cell 43, re-encodes the payload and
-updates the pinned SHA. It refuses to run if the expected source line is missing or ambiguous, and it compiles
-both the outer and inner notebooks before writing.
-
-## Archive
-
-Archived notebooks preserve experiments and public baselines. Their builders live in
-[`pipelines/archive/`](../pipelines/archive/); some still reference the frozen audit outputs used at the time.
-Do not edit archived notebooks unless intentionally reconstructing history.

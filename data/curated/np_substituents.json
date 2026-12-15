@@ -1,0 +1,127 @@
+{
+  "n_entries": 3252,
+  "min_mass": 1.007825032,
+  "max_mass": 197.22692592799999,
+  "top_substituents": [
+    {
+      "subst_smiles": "[H][*:1]",
+      "exact_mass": 1.007825032,
+      "attach_element": "H",
+      "occurrence_count": 999999
+    },
+    {
+      "subst_smiles": "C[*:1]",
+      "exact_mass": 15.023475095999999,
+      "attach_element": "C",
+      "occurrence_count": 135220
+    },
+    {
+      "subst_smiles": "O[*:1]",
+      "exact_mass": 17.002739652,
+      "attach_element": "O",
+      "occurrence_count": 61230
+    },
+    {
+      "subst_smiles": "CO[*:1]",
+      "exact_mass": 31.018389716,
+      "attach_element": "O",
+      "occurrence_count": 17020
+    },
+    {
+      "subst_smiles": "CC[*:1]",
+      "exact_mass": 29.03912516,
+      "attach_element": "C",
+      "occurrence_count": 16661
+    },
+    {
+      "subst_smiles": "O=C(O)[*:1]",
+      "exact_mass": 44.997654272,
+      "attach_element": "C",
+      "occurrence_count": 14559
+    },
+    {
+      "subst_smiles": "OC[*:1]",
+      "exact_mass": 31.018389716,
+      "attach_element": "C",
+      "occurrence_count": 9361
+    },
+    {
+      "subst_smiles": "c1ccc([*:1])cc1",
+      "exact_mass": 77.03912516,
+      "attach_element": "C",
+      "occurrence_count": 9141
+    },
+    {
+      "subst_smiles": "N[*:1]",
+      "exact_mass": 16.018724064,
+      "attach_element": "N",
+      "occurrence_count": 8272
+    },
+    {
+      "subst_smiles": "CCC[*:1]",
+      "exact_mass": 43.054775224,
+      "attach_element": "C",
+      "occurrence_count": 7962
+    },
+    {
+      "subst_smiles": "CC(C)[*:1]",
+      "exact_mass": 43.054775224,
+      "attach_element": "C",
+      "occurrence_count": 6803
+    },
+    {
+      "subst_smiles": "CCCC[*:1]",
+      "exact_mass": 57.070425288,
+      "attach_element": "C",
+      "occurrence_count": 5528
+    },
+    {
+      "subst_smiles": "Cl[*:1]",
+      "exact_mass": 34.96885268,
+      "attach_element": "Cl",
+      "occurrence_count": 5340
+    },
+    {
+      "subst_smiles": "O=C(O)C[*:1]",
+      "exact_mass": 59.013304336,
+      "attach_element": "C",
+      "occurrence_count": 4134
+    },
+    {
+      "subst_smiles": "CCCCC[*:1]",
+      "exact_mass": 71.086075352,
+      "attach_element": "C",
+      "occurrence_count": 3838
+    },
+    {
+      "subst_smiles": "COC(=O)[*:1]",
+      "exact_mass": 59.013304336000004,
+      "attach_element": "C",
+      "occurrence_count": 3599
+    },
+    {
+      "subst_smiles": "O=C[*:1]",
+      "exact_mass": 29.002739652,
+      "attach_element": "C",
+      "occurrence_count": 3558
+    },
+    {
+      "subst_smiles": "C=C[*:1]",
+      "exact_mass": 27.023475096,
+      "attach_element": "C",
+      "occurrence_count": 3469
+    },
+    {
+      "subst_smiles": "CC(=O)[*:1]",
+      "exact_mass": 43.018389716,
+      "attach_element": "C",
+      "occurrence_count": 3125
+    },
+    {
+      "subst_smiles": "CCCCCC[*:1]",
+      "exact_mass": 85.101725416,
+      "attach_element": "C",
+      "occurrence_count": 2655
+    }
+  ]
+}

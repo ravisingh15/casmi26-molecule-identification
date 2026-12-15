@@ -1,0 +1,38 @@
+{
+  "source_notebook": "notebooks/casmi26-v41-neural025-reproduction/casmi26-v41-neural025-reproduction.ipynb",
+  "source_notebook_sha256": "70578a6850662f4badc79e182513bc2ebec2de80ae571f38b3eedc48dbec8dc5",
+  "frozen_source_sha256": "aa1a43cd050f5428cad36a82143555422bd897d1ae48ebfc733f90ce67b88743",
+  "changes": [
+    "outer cell 0/1: describe the v49 consensus experiment",
+    "outer cell 9: heading now says fixed 0.25 fusion",
+    "outer cell 10: one-knob experiment tag changed to v49_one_knob_stage",
+    "outer cell 11: markdown describing the leader-safe consensus",
+    "outer cell 12: rebuild the one-knob file with w_mid=w_top, then apply w_mid=0.50",
+    "frozen pipeline, candidate set and neural scores unchanged"
+  ],
+  "neural_weight": 0.25,
+  "rrf_offset": 3.0,
+  "consensus": {
+    "w_top": 0.25,
+    "w_mid": 0.5,
+    "offset": 3.0
+  },
+  "experiment": "leader-safe consensus for ranks 2-25 on top of v41",
+  "control": "v41 public LB 0.466",
+  "evidence": {
+    "romanrozen_public_lb": 0.468,
+    "kozykappa_v2_public_lb": 0.468,
+    "recipe": "rank 1 unchanged; ranks 2-25 w_mid=0.50 at offset 3.0",
+    "public_split_molecules": "~125"
+  },
+  "invariants": [
+    "rank 1 identical to the one-knob v41 file for every molecule",
+    "candidate set identical to the one-knob v41 file for every molecule",
+    "one-knob file rebuilt row for row with w_mid=w_top before the consensus write"
+  ],
+  "caveat": "The public 0.468 reports are one public split; the expected effect is about one molecule. The consensus is a controlled tail reorder, not a new pipeline or a validated hidden-test gain.",
+  "notebook_sha256": "a0d3fd2d218da013af76ac15a74706772c7bc5aa7485d24dce3beac49bf3c1d6",
+  "kernel": "ravisinghiitbhu/casmi26-v49-submit",
+  "competition_submission": false,
+  "measured_public_score": null
+}

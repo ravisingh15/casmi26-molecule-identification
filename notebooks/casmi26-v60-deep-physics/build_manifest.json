@@ -1,0 +1,18 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v60-deep-physics",
+  "source_base": "notebooks/casmi26-v59-unlocked-physics/casmi26-v59-unlocked-physics.ipynb",
+  "patches_applied": [
+    "expanded_top1_contender_window_rank11",
+    "expanded_adjacent_swap_window_rank16",
+    "increased_swap_budget_4_swaps",
+    "inherited_v59_unlocked_physics_core"
+  ],
+  "invariants": {
+    "library_shield_lib_max": 0.87,
+    "preserves_all_physical_swaps": true,
+    "preserves_leader_moves": true,
+    "top1_search_depth": 11,
+    "adjacent_swap_depth": 16,
+    "max_adjacent_swaps": 4
+  }
+}

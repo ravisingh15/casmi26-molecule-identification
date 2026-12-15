@@ -29,11 +29,11 @@ TRAIN_PATH = RAW_DATA_DIR / "train.parquet"
 TEST_PATH = RAW_DATA_DIR / "test.parquet"
 SAMPLE_SUBMISSION_PATH = RAW_DATA_DIR / "sample_submission.csv"
 
-CURRENT_NOTEBOOK = NOTEBOOKS_DIR / "casmi26-v46-submit"
-BASE_NOTEBOOK = NOTEBOOKS_DIR / "casmi26-v41-neural025-reproduction"
+CURRENT_NOTEBOOK = NOTEBOOKS_DIR / "casmi26-v75-grandmaster-ensemble"
+BASE_NOTEBOOK = NOTEBOOKS_DIR / "casmi26-v74-silver0532"
 
 KAGGLE_COMPETITION = "enveda-CASMI26-molecule-id-mass-spectra"
-CURRENT_KERNEL = "ravisinghiitbhu/casmi26-v46-submit"
+CURRENT_KERNEL = "ravisinghiitbhu/casmi26-v75-grandmaster-ensemble"
 
 
 def ensure_repo_on_path() -> None:

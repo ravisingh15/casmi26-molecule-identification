@@ -30,8 +30,8 @@ POOL = None
 
 class RANK:
     W_A = (0.35, 0.55)      # weight on class-1 simulation rows; two priors averaged
-    SEEDS = (0, 1)
-    GBM = dict(max_depth=7, max_iter=500, learning_rate=0.03, min_samples_leaf=80, l2_regularization=1.0)
+    SEEDS = (0, 1, 2, 3, 4, 5)  # 6-seed bag (ghazarosbarseghyan91 v14 seeds)
+    GBM = dict(max_depth=6, max_iter=500, learning_rate=0.03, min_samples_leaf=80, l2_regularization=1.0)
 
 T0 = time.time()
 LOCAL = os.environ.get("CASMI_LOCAL") == "1"
@@ -149,44 +149,30 @@ def build_pool(L, workers):
     co_fp = np.load(os.path.join(d, "coco_fp.npy")); co_mass = np.load(os.path.join(d, "coco_mass.npy"))
     co_keys = np.asarray(cm["keys"], dtype=object); co_smi = np.asarray(cm["smiles"], dtype=object)
     # ADDED: ChEBI + LIPID MAPS (prvsiyan/chebi-lipidmaps-casmi26), same 6,930-bit packed fingerprints
-    bd = os.path.dirname(find("bio_fp.npy")); bm = pickle.load(open(os.path.join(bd, "bio_meta.pkl"), "rb"))
+    bd = os.path.dirname(find(os.path.join("casmi-chebi-lmsd-structures", "bio_fp.npy"))); bm = pickle.load(open(os.path.join(bd, "bio_meta.pkl"), "rb"))
     bkeys = np.asarray(bm["keys"], dtype=object); bnew = ~pd.Series(bkeys).isin(set(co_keys)).values
     co_fp = np.vstack([co_fp, np.load(os.path.join(bd, "bio_fp.npy"))[bnew]])
     co_mass = np.concatenate([co_mass, np.load(os.path.join(bd, "bio_mass.npy"))[bnew]])
     co_keys = np.concatenate([co_keys, bkeys[bnew]])
     co_smi = np.concatenate([co_smi, np.asarray(bm["smiles"], dtype=object)[bnew]])
     log(f"+ ChEBI/LIPID MAPS {int(bnew.sum()):,} new structures")
-    # ADDED (Hongbin Gu): PubChemLite CC0 (franciscoangulo/casmi26-pubchemlite-cc0-candidate-fingerprints),
-    # same 6,930-bit packed fingerprints. On our own lineage this added 356,820 net-new structures
-    # and moved the public LB 0.436 -> 0.442. Everything else in this notebook is unchanged.
-    pcd = os.path.dirname(find("pubchemlite_fp.npy"))
-    pcm = pickle.load(open(os.path.join(pcd, "pubchemlite_meta.pkl"), "rb"))
-    pckeys = np.asarray(pcm["keys"], dtype=object)
-    pcnew = ~pd.Series(pckeys).isin(set(co_keys)).values
-    co_fp = np.vstack([co_fp, np.load(os.path.join(pcd, "pubchemlite_fp.npy"))[pcnew]])
-    co_mass = np.concatenate([co_mass, np.load(os.path.join(pcd, "pubchemlite_mass.npy"))[pcnew]])
-    co_keys = np.concatenate([co_keys, pckeys[pcnew]])
-    co_smi = np.concatenate([co_smi, np.asarray(pcm["smiles"], dtype=object)[pcnew]])
-    log(f"+ PubChemLite CC0 {int(pcnew.sum()):,} new structures")
-    # ADDED (Hongbin Gu): CC BY ChEBI/LMSD (sergiomalv/casmi-chebi-lmsd-structures).
-    # On our own lineage swapping prvsiyan -> sergiomalv scored 0.434 -> 0.436 (+0.002, +35.7k net-new).
-    # Mount path is discovered by glob because Kaggle may nest it under /kaggle/input/datasets/<owner>.
-    import glob as _glob
-    log(f"[ccby] /kaggle/input entries: {sorted(os.listdir(chr(47) + chr(107) + chr(97) + chr(103) + chr(103) + chr(108) + chr(101) + chr(47) + chr(105) + chr(110) + chr(112) + chr(117) + chr(116)))}")
-    _cands = [p for p in _glob.glob("/kaggle/input/**/casmi-chebi-lmsd-structures", recursive=True) if os.path.isdir(p)]
-    log(f"[ccby] candidate dirs: {_cands}")
-    _sd = _cands[0] if _cands else None
-    if _sd is not None:
-        _sm = pickle.load(open(os.path.join(_sd, "bio_meta.pkl"), "rb"))
-        _sk = np.asarray(_sm["keys"], dtype=object)
-        _sn = ~pd.Series(_sk).isin(set(co_keys)).values
-        co_fp = np.vstack([co_fp, np.load(os.path.join(_sd, "bio_fp.npy"))[_sn]])
-        co_mass = np.concatenate([co_mass, np.load(os.path.join(_sd, "bio_mass.npy"))[_sn]])
-        co_keys = np.concatenate([co_keys, _sk[_sn]])
-        co_smi = np.concatenate([co_smi, np.asarray(_sm["smiles"], dtype=object)[_sn]])
-        log(f"+ CC BY ChEBI/LMSD {int(_sn.sum()):,} new structures from {_sd}")
-    else:
-        log("[ccby] dataset not mounted - skipped")
+    # PubChemLite CC0 candidates (idea: guhongbin/casmi26-v447-pubchemlite; block as in ahmedberatozer/casmi26-v14-pubchemlite;
+    # data: franciscoangulo/casmi26-pubchemlite-cc0-candidate-fingerprints, copied into the attributed v4g assets).
+    # New arrays are built first and swapped in only if every step succeeds; any failure keeps the previous pool.
+    try:
+        pcd = os.path.dirname(find(os.path.join("casmi26-pubchemlite-cc0-candidate-fingerprints", "pubchemlite_fp.npy")))
+        pcm = pickle.load(open(os.path.join(pcd, "pubchemlite_meta.pkl"), "rb"))
+        pckeys = np.asarray(pcm["keys"], dtype=object)
+        pcnew = ~pd.Series(pckeys).isin(set(co_keys)).values
+        _fp = np.vstack([co_fp, np.load(os.path.join(pcd, "pubchemlite_fp.npy"))[pcnew]])
+        _ms = np.concatenate([co_mass, np.load(os.path.join(pcd, "pubchemlite_mass.npy"))[pcnew]])
+        _ks = np.concatenate([co_keys, pckeys[pcnew]])
+        _sm = np.concatenate([co_smi, np.asarray(pcm["smiles"], dtype=object)[pcnew]])
+        assert len(_fp) == len(_ms) == len(_ks) == len(_sm), (len(_fp), len(_ms), len(_ks), len(_sm))
+        co_fp, co_mass, co_keys, co_smi = _fp, _ms, _ks, _sm
+        log(f"+ PubChemLite CC0 {int(pcnew.sum()):,} new structures")
+    except Exception as _pe:
+        log(f"PubChemLite CC0 skipped: {_pe!r}")
     tr = pd.DataFrame({"ik": L["ik"], "smi": L["smi"]}).dropna().drop_duplicates("ik")
     tr = tr[~tr.ik.isin(set(co_keys))]
     log(f"COCONUT {len(co_keys):,}; training structures to fingerprint {len(tr):,}")

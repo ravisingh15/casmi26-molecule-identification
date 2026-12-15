@@ -19,8 +19,8 @@ class CFG:
     N_ANALOG = 80
     SIM_POWER = 3.0
     W1_PRIORS = (0.30, 0.60)
-    SEEDS = (0, 1, 2, 3, 4, 5, 6, 7)
-    GBM = dict(max_depth=7, max_iter=500, learning_rate=0.03, min_samples_leaf=80, l2_regularization=1.0)
+    SEEDS = (0, 1, 2, 3, 4, 5, 6, 7)  # 8-seed bag (ghazarosbarseghyan91 v14 seeds)
+    GBM = dict(max_depth=6, max_iter=500, learning_rate=0.03, min_samples_leaf=80, l2_regularization=1.0)
     TOPN = 25
 
 

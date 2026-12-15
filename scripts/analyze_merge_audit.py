@@ -27,13 +27,14 @@ def load(run: Path):
 def describe(name: str, audit: pd.DataFrame) -> None:
     print(f"\n===== {name}: {len(audit)} molecules =====")
     print("branch_v41:", audit.branch_v41.value_counts().to_dict())
+    pop_gate = int(audit["pop_gate"].sum()) if "pop_gate" in audit.columns else "not recorded"
+    changed_col = "changed_by_v46" if "changed_by_v46" in audit.columns else "changed_by_v45"
     print("lib_max<0.9:", int((audit.lib_max < 0.9).sum()),
-          "| pop_gate:", int(audit.pop_gate.sum()),
-          "| changed:", int(audit.changed_by_v46.sum()) if "changed_by_v46" in audit else int(audit.changed_by_v45.sum()))
+          "| pop_gate:", pop_gate,
+          "| changed:", int(audit[changed_col].sum()))
     print("order_changed:", int(audit.order_changed.sum()),
           "| top1_changed:", int(audit.top1_changed.sum()),
           "| set_changed:", int(audit.set_changed.sum()))
-    changed_col = "changed_by_v46" if "changed_by_v46" in audit else "changed_by_v45"
     treated = audit[audit[changed_col]]
     if len(treated):
         print("\ntreated molecules:")

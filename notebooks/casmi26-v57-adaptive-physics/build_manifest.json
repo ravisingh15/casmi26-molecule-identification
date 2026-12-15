@@ -1,0 +1,15 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v57-adaptive-physics",
+  "source_base": "notebooks/casmi26-v56-variant-m-rescue/casmi26-v56-variant-m-rescue.ipynb",
+  "patches_applied": [
+    "adaptive_peak_count_spectrum_gate",
+    "strong_margin_physical_override",
+    "negative_mode_decisive_margin_support",
+    "single_chunk_energy_vote_adaptation"
+  ],
+  "invariants": {
+    "library_shield_lib_max": 0.87,
+    "ranks_2_to_24_preserved": true,
+    "rescue_slot_25": true
+  }
+}

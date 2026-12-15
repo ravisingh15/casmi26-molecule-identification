@@ -1,0 +1,23 @@
+{
+  "kernel_id": "ravisinghiitbhu/casmi26-v69-dual-channel-sota",
+  "kernel_title": "casmi26-v69-dual-channel-sota",
+  "source_notebook": "notebooks/casmi26-v68-hybrid-denovo/casmi26-v68-hybrid-denovo.ipynb",
+  "source_sha256": "4befcbca5735a94129e8bb535b579b720985a977c4550de225a80a2007279aaa",
+  "output_notebook": "notebooks/casmi26-v69-dual-channel-sota/casmi26-v69-dual-channel-sota.ipynb",
+  "output_sha256": "f7ca765f466ac39f64c23d03afe14db5139366a5621f4c47621a998453f9d904",
+  "gen_n_analog": 30,
+  "gen_max_total": 300,
+  "gen_fp_parents": 15,
+  "gen_fp_win_da": 45.0,
+  "dataset_sources": [
+    "sanpier/casmi-spectrum-model-v1",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "sanpier/catalogue-experiment-saner",
+    "metric/rdkit-2026-3-3-wheel",
+    "ravisinghiitbhu/casmi26-curated-np-bank"
+  ]
+}

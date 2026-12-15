@@ -1,0 +1,54 @@
+{
+  "K=6": {
+    "total_queries": 60,
+    "truths_generated": 2,
+    "generation_recall": 0.0333,
+    "mrr_at_25": 0.0056,
+    "top1_accuracy": 0.0,
+    "top5_accuracy": 0.0167,
+    "top25_accuracy": 0.0167,
+    "mean_candidates_per_query": 9.17,
+    "mean_decoys_per_query": 9.13,
+    "median_best_parent_rank": 2,
+    "runtime_seconds": 26.17
+  },
+  "K=12": {
+    "total_queries": 60,
+    "truths_generated": 3,
+    "generation_recall": 0.05,
+    "mrr_at_25": 0.0222,
+    "top1_accuracy": 0.0167,
+    "top5_accuracy": 0.0333,
+    "top25_accuracy": 0.0333,
+    "mean_candidates_per_query": 14.62,
+    "mean_decoys_per_query": 14.57,
+    "median_best_parent_rank": 4,
+    "runtime_seconds": 31.14
+  },
+  "K=20": {
+    "total_queries": 60,
+    "truths_generated": 3,
+    "generation_recall": 0.05,
+    "mrr_at_25": 0.0222,
+    "top1_accuracy": 0.0167,
+    "top5_accuracy": 0.0333,
+    "top25_accuracy": 0.0333,
+    "mean_candidates_per_query": 19.07,
+    "mean_decoys_per_query": 19.02,
+    "median_best_parent_rank": 4,
+    "runtime_seconds": 34.82
+  },
+  "K=30": {
+    "total_queries": 60,
+    "truths_generated": 3,
+    "generation_recall": 0.05,
+    "mrr_at_25": 0.0222,
+    "top1_accuracy": 0.0167,
+    "top5_accuracy": 0.0333,
+    "top25_accuracy": 0.0333,
+    "mean_candidates_per_query": 23.8,
+    "mean_decoys_per_query": 23.75,
+    "median_best_parent_rank": 4,
+    "runtime_seconds": 36.33
+  }
+}

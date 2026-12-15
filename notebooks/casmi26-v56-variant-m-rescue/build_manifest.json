@@ -1,0 +1,12 @@
+{
+  "source_notebook": "research/community_kernels/busyaprime_lb-0-477-two-0-472-fixes-merged-the-right-way/lb-0-477-two-0-472-fixes-merged-the-right-way.ipynb",
+  "source_notebook_sha256": "91e52d56c05873ac75b99cfbd40709470f47aa3635baf7a476ccf08dd0e0410b",
+  "kernel": "ravisinghiitbhu/casmi26-v56-variant-m-rescue",
+  "target_score": 0.48,
+  "recipe": "v56 Variant M Rescue: v54 base (0.477) + tail rescue (rescue=1 on slot 25) + robust pxm_merge",
+  "upstream": "busyaprime/lb-0-477-two-0-472-fixes-merged-the-right-way",
+  "rescue_slots": 1,
+  "w_top": 0.25,
+  "w_mid": 0.75,
+  "notebook_sha256": "79cbfbce62c8ad3175c3a0d96ffe0528322653d27247ff4124665376ec9c609c"
+}

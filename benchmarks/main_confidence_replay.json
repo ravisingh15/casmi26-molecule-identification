@@ -1,0 +1,1081 @@
+{
+  "protocol": "NP panel development proxy",
+  "gates": {
+    "reference_in_other_libraries": {
+      "molecules": 250,
+      "policies": {
+        "v41_proxy": {
+          "mrr25": 0.9796,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "ts2.0": {
+          "mrr25": 0.9778095238095239,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0017904761904761909,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004019047619047619,
+            -0.00022857142857142865
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts2.5": {
+          "mrr25": 0.9771428571428571,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0024571428571428574,
+          "paired_molecule_bootstrap_ci95": [
+            -0.005123809523809524,
+            -0.0004571428571428573
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 5
+        },
+        "ts3.0": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3.5": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006019523809523811,
+            -0.0006857142857142859
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3.0_only": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "margin1.5": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "margin2.0": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0006857142857142859
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "margin2.5": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0006666666666666668
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "tpop10": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006019047619047619,
+            -0.0006857142857142859
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_and_margin2": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_or_margin1.5": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006019523809523811,
+            -0.0006857142857142859
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_lib0.8": {
+          "mrr25": 0.9778095238095239,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0017904761904761909,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004019047619047619,
+            -0.00022857142857142865
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts3_lib0.7": {
+          "mrr25": 0.9787047619047619,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0008952380952380954,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0024571428571428574,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 2
+        },
+        "ts3_margin2_lib0.8": {
+          "mrr25": 0.9778095238095239,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0017904761904761909,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0038095238095238104,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts3_S2": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006038095238095239,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_S4": {
+          "mrr25": 0.9789333333333334,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006666666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            -0.002,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 1
+        },
+        "ts2.5_S4": {
+          "mrr25": 0.9789333333333334,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006666666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            -0.002,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 1
+        },
+        "ts3_pop1": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_pop3": {
+          "mrr25": 0.9778095238095239,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0017904761904761909,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004019047619047619,
+            -0.00022857142857142865
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts3_S3_pop1": {
+          "mrr25": 0.9776,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.002,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004666666666666667,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "always": {
+          "mrr25": 0.9764761904761905,
+          "top1": 0.964,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0031238095238095244,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00601904761904762,
+            -0.0008952380952380954
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        }
+      }
+    },
+    "structure_in_pool_no_reference": {
+      "molecules": 250,
+      "policies": {
+        "v41_proxy": {
+          "mrr25": 0.9882352941176471,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "ts2.0": {
+          "mrr25": 0.9875555555555555,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006797385620915033,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0020392156862745095,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 2
+        },
+        "ts2.5": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3.0": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3.5": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3.0_only": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "margin1.5": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "margin2.0": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "margin2.5": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00334640522875817,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "tpop10": {
+          "mrr25": 0.9875555555555555,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006797385620915033,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0020261437908496733,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 2
+        },
+        "ts3_and_margin2": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_or_margin1.5": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033467320261437914,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_lib0.8": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_lib0.7": {
+          "mrr25": 0.9875686274509803,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006666666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            -0.002,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 1
+        },
+        "ts3_margin2_lib0.8": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_S2": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0033464052287581706,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_S4": {
+          "mrr25": 0.9875686274509804,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006666666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            -0.002,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 1
+        },
+        "ts2.5_S4": {
+          "mrr25": 0.9875686274509804,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006666666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            -0.002,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 1
+        },
+        "ts3_pop1": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_pop3": {
+          "mrr25": 0.9875555555555555,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0006797385620915033,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0020261437908496733,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 2
+        },
+        "ts3_S3_pop1": {
+          "mrr25": 0.9869019607843138,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013333333333333335,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003333333333333334,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 2
+        },
+        "always": {
+          "mrr25": 0.9868888888888889,
+          "top1": 0.98,
+          "hit25": 1.0,
+          "delta_vs_gentle": -0.0013464052287581701,
+          "paired_molecule_bootstrap_ci95": [
+            -0.003359477124183007,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        }
+      }
+    },
+    "pubchem_only": {
+      "molecules": 250,
+      "policies": {
+        "v41_proxy": {
+          "mrr25": 0.7143247474747475,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "ts2.0": {
+          "mrr25": 0.7487080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.034383333333333335,
+          "paired_molecule_bootstrap_ci95": [
+            0.023998333333333333,
+            0.045134166666666656
+          ],
+          "wins_vs_gentle": 38,
+          "losses_vs_gentle": 2
+        },
+        "ts2.5": {
+          "mrr25": 0.7507080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03638333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.0261325,
+            0.04743416666666665
+          ],
+          "wins_vs_gentle": 40,
+          "losses_vs_gentle": 2
+        },
+        "ts3.0": {
+          "mrr25": 0.7537080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03938333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.02814875,
+            0.051
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 2
+        },
+        "ts3.5": {
+          "mrr25": 0.7550414141414141,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.04071666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.029298333333333332,
+            0.052417916666666654
+          ],
+          "wins_vs_gentle": 45,
+          "losses_vs_gentle": 3
+        },
+        "ts3.0_only": {
+          "mrr25": 0.7517080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03738333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.026065416666666667,
+            0.04941666666666667
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 4
+        },
+        "margin1.5": {
+          "mrr25": 0.7447080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03038333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.02005,
+            0.041916666666666665
+          ],
+          "wins_vs_gentle": 34,
+          "losses_vs_gentle": 3
+        },
+        "margin2.0": {
+          "mrr25": 0.7457080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03138333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.02105,
+            0.04241708333333333
+          ],
+          "wins_vs_gentle": 35,
+          "losses_vs_gentle": 3
+        },
+        "margin2.5": {
+          "mrr25": 0.7480414141414142,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.033716666666666666,
+          "paired_molecule_bootstrap_ci95": [
+            0.022983333333333335,
+            0.04505083333333332
+          ],
+          "wins_vs_gentle": 38,
+          "losses_vs_gentle": 3
+        },
+        "tpop10": {
+          "mrr25": 0.7530414141414142,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03871666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.027600000000000003,
+            0.050633333333333336
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 3
+        },
+        "ts3_and_margin2": {
+          "mrr25": 0.7463747474747474,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.032049999999999995,
+          "paired_molecule_bootstrap_ci95": [
+            0.021682916666666666,
+            0.0433
+          ],
+          "wins_vs_gentle": 35,
+          "losses_vs_gentle": 2
+        },
+        "ts3_or_margin1.5": {
+          "mrr25": 0.7530414141414142,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03871666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.02766625,
+            0.05013416666666666
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 3
+        },
+        "ts3_lib0.8": {
+          "mrr25": 0.7513747474747474,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03705,
+          "paired_molecule_bootstrap_ci95": [
+            0.026,
+            0.04858333333333333
+          ],
+          "wins_vs_gentle": 39,
+          "losses_vs_gentle": 1
+        },
+        "ts3_lib0.7": {
+          "mrr25": 0.7442414141414142,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.029916666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            0.020162500000000003,
+            0.04016666666666667
+          ],
+          "wins_vs_gentle": 31,
+          "losses_vs_gentle": 0
+        },
+        "ts3_margin2_lib0.8": {
+          "mrr25": 0.7440414141414142,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.02971666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.019965833333333335,
+            0.04
+          ],
+          "wins_vs_gentle": 31,
+          "losses_vs_gentle": 1
+        },
+        "ts3_S2": {
+          "mrr25": 0.7537080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03938333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.02833291666666667,
+            0.050983749999999994
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 2
+        },
+        "ts3_S4": {
+          "mrr25": 0.7357914141414141,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.02146666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.0128,
+            0.031133333333333332
+          ],
+          "wins_vs_gentle": 23,
+          "losses_vs_gentle": 2
+        },
+        "ts2.5_S4": {
+          "mrr25": 0.7347914141414141,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.020466666666666668,
+          "paired_molecule_bootstrap_ci95": [
+            0.012266666666666665,
+            0.02946666666666667
+          ],
+          "wins_vs_gentle": 22,
+          "losses_vs_gentle": 2
+        },
+        "ts3_pop1": {
+          "mrr25": 0.7537080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03938333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.02868291666666667,
+            0.05065166666666665
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 2
+        },
+        "ts3_pop3": {
+          "mrr25": 0.7537080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03938333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.028548749999999998,
+            0.05118333333333333
+          ],
+          "wins_vs_gentle": 43,
+          "losses_vs_gentle": 2
+        },
+        "ts3_S3_pop1": {
+          "mrr25": 0.7512080808080808,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.03688333333333333,
+          "paired_molecule_bootstrap_ci95": [
+            0.025916666666666668,
+            0.04846666666666667
+          ],
+          "wins_vs_gentle": 40,
+          "losses_vs_gentle": 2
+        },
+        "always": {
+          "mrr25": 0.7550414141414141,
+          "top1": 0.572,
+          "hit25": 0.964,
+          "delta_vs_gentle": 0.04071666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            0.02921666666666667,
+            0.0528
+          ],
+          "wins_vs_gentle": 45,
+          "losses_vs_gentle": 3
+        }
+      }
+    },
+    "removed_from_both_databases": {
+      "molecules": 250,
+      "policies": {
+        "v41_proxy": {
+          "mrr25": 0.36003809523809527,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": 0.0,
+          "paired_molecule_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 0
+        },
+        "ts2.0": {
+          "mrr25": 0.35794920634920635,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.002088888888888889,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004533333333333333,
+            -0.0002222222222222222
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts2.5": {
+          "mrr25": 0.35683809523809523,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0032,
+          "paired_molecule_bootstrap_ci95": [
+            -0.006044444444444444,
+            -0.0008888888888888889
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 7
+        },
+        "ts3.0": {
+          "mrr25": 0.355430303030303,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.004607792207792208,
+          "paired_molecule_bootstrap_ci95": [
+            -0.007866666666666666,
+            -0.0018522366522366522
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 10
+        },
+        "ts3.5": {
+          "mrr25": 0.35409696969696974,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005941125541125541,
+          "paired_molecule_bootstrap_ci95": [
+            -0.00971890331890332,
+            -0.0026522366522366524
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 12
+        },
+        "ts3.0_only": {
+          "mrr25": 0.355430303030303,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.004607792207792208,
+          "paired_molecule_bootstrap_ci95": [
+            -0.007896681096681096,
+            -0.0018378066378066378
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 10
+        },
+        "margin1.5": {
+          "mrr25": 0.3552080808080808,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.00483001443001443,
+          "paired_molecule_bootstrap_ci95": [
+            -0.008327056277056278,
+            -0.0018229870129870187
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 9
+        },
+        "margin2.0": {
+          "mrr25": 0.354319191919192,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005718903318903319,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009482251082251082,
+            -0.002444444444444445
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 11
+        },
+        "margin2.5": {
+          "mrr25": 0.35409696969696974,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005941125541125541,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009763737373737374,
+            -0.0027555555555555554
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 12
+        },
+        "tpop10": {
+          "mrr25": 0.354319191919192,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005718903318903319,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009528542568542568,
+            -0.0026089177489177495
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 11
+        },
+        "ts3_and_margin2": {
+          "mrr25": 0.3556525252525253,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.004385569985569986,
+          "paired_molecule_bootstrap_ci95": [
+            -0.007763347763347762,
+            -0.0016011255411255412
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 9
+        },
+        "ts3_or_margin1.5": {
+          "mrr25": 0.35409696969696974,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005941125541125541,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009822222222222224,
+            -0.002726305916305922
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 12
+        },
+        "ts3_lib0.8": {
+          "mrr25": 0.35774141414141414,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0022966810966810964,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004844444444444445,
+            -0.0004155844155844155
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 5
+        },
+        "ts3_lib0.7": {
+          "mrr25": 0.3589414141414142,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0010966810966810967,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0028311688311688315,
+            0.0
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 3
+        },
+        "ts3_margin2_lib0.8": {
+          "mrr25": 0.3579636363636364,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.002074458874458874,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004474458874458874,
+            -0.00020779220779220775
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts3_S2": {
+          "mrr25": 0.355430303030303,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.004607792207792208,
+          "paired_molecule_bootstrap_ci95": [
+            -0.007882279942279942,
+            -0.0017777777777777779
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 10
+        },
+        "ts3_S4": {
+          "mrr25": 0.35870476190476186,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0013333333333333335,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0031111111111111114,
+            -0.0002222222222222222
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts2.5_S4": {
+          "mrr25": 0.35870476190476186,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0013333333333333335,
+          "paired_molecule_bootstrap_ci95": [
+            -0.0031111111111111114,
+            -0.0002222222222222222
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 4
+        },
+        "ts3_pop1": {
+          "mrr25": 0.355430303030303,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.004607792207792208,
+          "paired_molecule_bootstrap_ci95": [
+            -0.007941486291486291,
+            -0.0018070418470418578
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 10
+        },
+        "ts3_pop3": {
+          "mrr25": 0.3576525252525253,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.0023855699855699856,
+          "paired_molecule_bootstrap_ci95": [
+            -0.004726695526695526,
+            -0.0006522366522366522
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "ts3_S3_pop1": {
+          "mrr25": 0.35737142857142856,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.002666666666666667,
+          "paired_molecule_bootstrap_ci95": [
+            -0.005333333333333334,
+            -0.0006666666666666666
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 6
+        },
+        "always": {
+          "mrr25": 0.35409696969696974,
+          "top1": 0.34,
+          "hit25": 0.396,
+          "delta_vs_gentle": -0.005941125541125541,
+          "paired_molecule_bootstrap_ci95": [
+            -0.009866666666666668,
+            -0.002741125541125541
+          ],
+          "wins_vs_gentle": 0,
+          "losses_vs_gentle": 12
+        }
+      }
+    }
+  }
+}

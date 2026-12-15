@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-11-02 06:34:16",
+  "total_queries": 180,
+  "train_queries": 120,
+  "test_queries": 60,
+  "k_parents": 20,
+  "max_per_parent": 30,
+  "derivable_fraction": 0.75,
+  "total_candidate_rows": 5206,
+  "total_truths": 77,
+  "total_decoys": 5129,
+  "training_triples_queries": 77,
+  "min_truths_per_query": 1,
+  "min_decoys_per_query": 5,
+  "test_eval_metrics": {
+    "total_queries": 60,
+    "truths_generated": 45,
+    "generation_recall": 0.75,
+    "mrr_at_25": 0.2868,
+    "top1_accuracy": 0.1833,
+    "top5_accuracy": 0.4167,
+    "top25_accuracy": 0.6167,
+    "mean_candidates_per_query": 35.9,
+    "mean_decoys_per_query": 35.15,
+    "median_best_parent_rank": 2
+  }
+}
